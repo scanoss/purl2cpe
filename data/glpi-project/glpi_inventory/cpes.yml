@@ -35,3 +35,4 @@ cpes:
   - cpe:2.3:a:glpi-project:glpi_inventory:1.6.3:*:*:*:*:*:*:*
   - cpe:2.3:a:glpi-project:glpi_inventory:1.6.4:*:*:*:*:*:*:*
   - cpe:2.3:a:glpi-project:glpi_inventory:1.6.5:*:*:*:*:*:*:*
+  - cpe:2.3:a:glpi-project:glpi_inventory:*:*:*:*:*:glpi:*:*

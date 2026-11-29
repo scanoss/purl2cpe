@@ -101,3 +101,5 @@ cpes:
   - cpe:2.3:a:dpgaspar:flask-appbuilder:4.6.4:*:*:*:*:*:*:*
   - cpe:2.3:a:dpgaspar:flask-appbuilder:4.7.0:*:*:*:*:*:*:*
   - cpe:2.3:a:dpgaspar:flask-appbuilder:4.8.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:dpgaspar:flask-appbuilder:4.8.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:dpgaspar:flask-appbuilder:5.0.0:*:*:*:*:*:*:*

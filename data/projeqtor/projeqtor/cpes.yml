@@ -53,7 +53,24 @@ cpes:
   - cpe:2.3:a:projeqtor:projeqtor:11.1.4:*:*:*:*:*:*:*
   - cpe:2.3:a:projeqtor:projeqtor:11.1.5:*:*:*:*:*:*:*
   - cpe:2.3:a:projeqtor:projeqtor:11.2.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:projeqtor:projeqtor:11.2.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:projeqtor:projeqtor:11.2.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:projeqtor:projeqtor:11.2.3:*:*:*:*:*:*:*
+  - cpe:2.3:a:projeqtor:projeqtor:11.2.4:*:*:*:*:*:*:*
+  - cpe:2.3:a:projeqtor:projeqtor:11.2.5:*:*:*:*:*:*:*
+  - cpe:2.3:a:projeqtor:projeqtor:11.3.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:projeqtor:projeqtor:11.3.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:projeqtor:projeqtor:11.3.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:projeqtor:projeqtor:11.3.3:*:*:*:*:*:*:*
+  - cpe:2.3:a:projeqtor:projeqtor:11.4.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:projeqtor:projeqtor:11.4.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:projeqtor:projeqtor:11.4.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:projeqtor:projeqtor:11.4.3:*:*:*:*:*:*:*
+  - cpe:2.3:a:projeqtor:projeqtor:11.4.4:*:*:*:*:*:*:*
   - cpe:2.3:a:projeqtor:projeqtor:1.2.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:projeqtor:projeqtor:12.0.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:projeqtor:projeqtor:12.0.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:projeqtor:projeqtor:12.0.2:*:*:*:*:*:*:*
   - cpe:2.3:a:projeqtor:projeqtor:1.2.1:*:*:*:*:*:*:*
   - cpe:2.3:a:projeqtor:projeqtor:1.3.0:*:*:*:*:*:*:*
   - cpe:2.3:a:projeqtor:projeqtor:1.3.1:*:*:*:*:*:*:*

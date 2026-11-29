@@ -100,6 +100,7 @@ cpes:
   - cpe:2.3:a:gimp:gimp:2.0.6:*:*:*:*:*:*:*
   - cpe:2.3:a:gimp:gimp:2.0:rc1:*:*:*:*:*:*
   - cpe:2.3:a:gimp:gimp:2.1.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:gimp:gimp:2.10:*:*:*:*:*:*:*
   - cpe:2.3:a:gimp:gimp:2.10.0:*:*:*:*:*:*:*
   - cpe:2.3:a:gimp:gimp:2.10.0:rc1:*:*:*:*:*:*
   - cpe:2.3:a:gimp:gimp:2.10.0:rc2:*:*:*:*:*:*

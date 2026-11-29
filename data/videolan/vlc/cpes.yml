@@ -62,3 +62,4 @@ cpes:
   - cpe:2.3:a:videolan:vlc:0.8.6d:*:*:*:*:*:*:*
   - cpe:2.3:a:videolan:vlc:0.8.6e:*:*:*:*:*:*:*
   - cpe:2.3:a:videolan:vlc:2.1.4:*:*:*:*:*:*:*
+  - cpe:2.3:a:videolan:vlc:3.0.23:*:*:*:*:*:*:*

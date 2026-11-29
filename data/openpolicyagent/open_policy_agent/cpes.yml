@@ -167,6 +167,7 @@ cpes:
   - cpe:2.3:a:openpolicyagent:open_policy_agent:0.66.0:*:*:*:*:*:*:*
   - cpe:2.3:a:openpolicyagent:open_policy_agent:0.67.0:*:*:*:*:*:*:*
   - cpe:2.3:a:openpolicyagent:open_policy_agent:0.67.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:openpolicyagent:open_policy_agent:0.68.0:*:*:*:*:*:*:*
   - cpe:2.3:a:openpolicyagent:open_policy_agent:0.7.0:*:*:*:*:*:*:*
   - cpe:2.3:a:openpolicyagent:open_policy_agent:0.7.1:*:*:*:*:*:*:*
   - cpe:2.3:a:openpolicyagent:open_policy_agent:0.8.0:*:*:*:*:*:*:*

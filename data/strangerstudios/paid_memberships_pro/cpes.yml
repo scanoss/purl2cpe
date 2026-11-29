@@ -279,6 +279,7 @@ cpes:
   - cpe:2.3:a:strangerstudios:paid_memberships_pro:3.0.3:*:*:*:*:wordpress:*:*
   - cpe:2.3:a:strangerstudios:paid_memberships_pro:3.0.4:*:*:*:*:wordpress:*:*
   - cpe:2.3:a:strangerstudios:paid_memberships_pro:3.0.5:*:*:*:*:wordpress:*:*
+  - cpe:2.3:a:strangerstudios:paid_memberships_pro:3.0.6:*:*:*:*:wordpress:*:*
   - cpe:2.3:a:strangerstudios:paid_memberships_pro:3.0:*:*:*:*:wordpress:*:*
   - cpe:2.3:a:strangerstudios:paid_memberships_pro:*:*:*:*:*:wordpress:*:*
   - cpe:2.3:a:strangerstudios:paid_memberships_pro:-:*:*:*:*:wordpress:*:*
