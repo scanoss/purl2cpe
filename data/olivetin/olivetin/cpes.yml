@@ -115,6 +115,7 @@ cpes:
   - cpe:2.3:a:olivetin:olivetin:3000.1.1:*:*:*:*:*:*:*
   - cpe:2.3:a:olivetin:olivetin:3000.11.0:*:*:*:*:*:*:*
   - cpe:2.3:a:olivetin:olivetin:3000.11.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:olivetin:olivetin:3000.11.2:*:*:*:*:*:*:*
   - cpe:2.3:a:olivetin:olivetin:3000.1.2:*:*:*:*:*:*:*
   - cpe:2.3:a:olivetin:olivetin:3000.2.0:*:*:*:*:*:*:*
   - cpe:2.3:a:olivetin:olivetin:3000.2.1:*:*:*:*:*:*:*
