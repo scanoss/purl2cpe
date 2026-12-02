@@ -15,6 +15,7 @@ cpes:
   - cpe:2.3:a:ggml:llama.cpp:0.8.0:*:*:*:*:*:*:*
   - cpe:2.3:a:ggml:llama.cpp:0.9.0:*:*:*:*:*:*:*
   - cpe:2.3:a:ggml:llama.cpp:1.0.0:-:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:1.1.0:*:*:*:*:*:*:*
   - cpe:2.3:a:ggml:llama.cpp:b10000:*:*:*:*:*:*:*
   - cpe:2.3:a:ggml:llama.cpp:b10001:*:*:*:*:*:*:*
   - cpe:2.3:a:ggml:llama.cpp:b10002:*:*:*:*:*:*:*
@@ -1974,10 +1975,69 @@ cpes:
   - cpe:2.3:a:ggml:llama.cpp:b1257:*:*:*:*:*:*:*
   - cpe:2.3:a:ggml:llama.cpp:b12572:*:*:*:*:*:*:*
   - cpe:2.3:a:ggml:llama.cpp:b12576:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12577:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12578:*:*:*:*:*:*:*
   - cpe:2.3:a:ggml:llama.cpp:b1258:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12580:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12584:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12588:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12589:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12590:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12591:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12596:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12597:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12599:*:*:*:*:*:*:*
   - cpe:2.3:a:ggml:llama.cpp:b1260:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12600:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12602:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12603:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12604:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12606:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12608:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12609:*:*:*:*:*:*:*
   - cpe:2.3:a:ggml:llama.cpp:b1261:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12611:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12612:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12613:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12614:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12615:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12617:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12618:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12619:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12620:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12621:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12622:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12623:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12624:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12625:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12626:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12627:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12628:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12629:*:*:*:*:*:*:*
   - cpe:2.3:a:ggml:llama.cpp:b1263:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12631:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12632:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12633:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12634:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12635:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12636:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12637:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12638:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12640:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12641:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12642:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12643:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12644:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12645:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12646:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12647:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12648:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12649:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12650:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12651:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12653:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12655:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b12657:*:*:*:*:*:*:*
   - cpe:2.3:a:ggml:llama.cpp:b1266:*:*:*:*:*:*:*
   - cpe:2.3:a:ggml:llama.cpp:b1269:*:*:*:*:*:*:*
   - cpe:2.3:a:ggml:llama.cpp:b1273:*:*:*:*:*:*:*

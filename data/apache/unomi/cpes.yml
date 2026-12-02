@@ -1,4 +1,5 @@
 cpes:
+  - cpe:2.3:a:apache:unomi:*:*:*:*:*:*:*:*
   - cpe:2.3:a:apache:unomi:1.3.0:*:*:*:*:*:*:*
   - cpe:2.3:a:apache:unomi:1.3.0:incubating:*:*:*:*:*:*
   - cpe:2.3:a:apache:unomi:1.4.0:*:*:*:*:*:*:*

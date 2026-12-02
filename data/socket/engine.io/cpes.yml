@@ -212,14 +212,23 @@ cpes:
   - cpe:2.3:a:socket:engine.io:3.6.0:*:*:*:*:node.js:*:*
   - cpe:2.3:a:socket:engine.io:3.6.1:*:*:*:*:node.js:*:*
   - cpe:2.3:a:socket:engine.io:3.6.2:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:socket:engine.io:4.0.0:-:*:*:*:*:*:*
+  - cpe:2.3:a:socket:engine.io:4.0.0:alpha0:*:*:*:*:*:*
   - cpe:2.3:a:socket:engine.io:4.0.0:alpha0:*:*:*:node.js:*:*
+  - cpe:2.3:a:socket:engine.io:4.0.0:alpha1:*:*:*:*:*:*
   - cpe:2.3:a:socket:engine.io:4.0.0:alpha1:*:*:*:node.js:*:*
   - cpe:2.3:a:socket:engine.io:4.0.0:-:*:*:*:node.js:*:*
+  - cpe:2.3:a:socket:engine.io:4.0.1:*:*:*:*:*:*:*
   - cpe:2.3:a:socket:engine.io:4.0.1:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:socket:engine.io:4.0.2:*:*:*:*:*:*:*
   - cpe:2.3:a:socket:engine.io:4.0.2:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:socket:engine.io:4.0.3:*:*:*:*:*:*:*
   - cpe:2.3:a:socket:engine.io:4.0.3:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:socket:engine.io:4.0.4:*:*:*:*:*:*:*
   - cpe:2.3:a:socket:engine.io:4.0.4:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:socket:engine.io:4.0.5:*:*:*:*:*:*:*
   - cpe:2.3:a:socket:engine.io:4.0.5:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:socket:engine.io:4.0.6:*:*:*:*:*:*:*
   - cpe:2.3:a:socket:engine.io:4.0.6:*:*:*:*:node.js:*:*
   - cpe:2.3:a:socket:engine.io:4.1.0:*:*:*:*:node.js:*:*
   - cpe:2.3:a:socket:engine.io:4.1.1:*:*:*:*:node.js:*:*
@@ -255,3 +264,6 @@ cpes:
   - cpe:2.3:a:socket:engine.io:6.6.4:*:*:*:*:node.js:*:*
   - cpe:2.3:a:socket:engine.io:6.6.5:*:*:*:*:node.js:*:*
   - cpe:2.3:a:socket:engine.io:6.6.6:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:socket:engine.io:6.6.7:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:socket:engine.io:6.6.8:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:socket:engine.io:6.6.9:*:*:*:*:node.js:*:*

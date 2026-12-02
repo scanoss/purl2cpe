@@ -759,8 +759,42 @@ cpes:
   - cpe:2.3:a:ash-hq:ash_framework:3.31.0:*:*:*:*:*:*:*
   - cpe:2.3:a:ash-hq:ash_framework:3.31.1:*:*:*:*:*:*:*
   - cpe:2.3:a:ash-hq:ash_framework:3.31.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:ash-hq:ash_framework:3.31.3:*:*:*:*:*:*:*
   - cpe:2.3:a:ash-hq:ash_framework:3.3.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:ash-hq:ash_framework:3.32.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:ash-hq:ash_framework:3.32.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:ash-hq:ash_framework:3.32.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:ash-hq:ash_framework:3.32.3:*:*:*:*:*:*:*
   - cpe:2.3:a:ash-hq:ash_framework:3.3.3:*:*:*:*:*:*:*
+  - cpe:2.3:a:ash-hq:ash_framework:3.33.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:ash-hq:ash_framework:3.33.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:ash-hq:ash_framework:3.33.10:*:*:*:*:*:*:*
+  - cpe:2.3:a:ash-hq:ash_framework:3.33.11:*:*:*:*:*:*:*
+  - cpe:2.3:a:ash-hq:ash_framework:3.33.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:ash-hq:ash_framework:3.33.3:*:*:*:*:*:*:*
+  - cpe:2.3:a:ash-hq:ash_framework:3.33.4:*:*:*:*:*:*:*
+  - cpe:2.3:a:ash-hq:ash_framework:3.33.5:*:*:*:*:*:*:*
+  - cpe:2.3:a:ash-hq:ash_framework:3.33.6:*:*:*:*:*:*:*
+  - cpe:2.3:a:ash-hq:ash_framework:3.33.7:*:*:*:*:*:*:*
+  - cpe:2.3:a:ash-hq:ash_framework:3.33.9:*:*:*:*:*:*:*
+  - cpe:2.3:a:ash-hq:ash_framework:3.34.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:ash-hq:ash_framework:3.34.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:ash-hq:ash_framework:3.34.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:ash-hq:ash_framework:3.34.3:*:*:*:*:*:*:*
+  - cpe:2.3:a:ash-hq:ash_framework:3.34.4:*:*:*:*:*:*:*
+  - cpe:2.3:a:ash-hq:ash_framework:3.34.5:*:*:*:*:*:*:*
+  - cpe:2.3:a:ash-hq:ash_framework:3.34.6:*:*:*:*:*:*:*
+  - cpe:2.3:a:ash-hq:ash_framework:3.35.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:ash-hq:ash_framework:3.36.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:ash-hq:ash_framework:3.36.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:ash-hq:ash_framework:3.37.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:ash-hq:ash_framework:3.37.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:ash-hq:ash_framework:3.37.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:ash-hq:ash_framework:3.37.3:*:*:*:*:*:*:*
+  - cpe:2.3:a:ash-hq:ash_framework:3.37.4:*:*:*:*:*:*:*
+  - cpe:2.3:a:ash-hq:ash_framework:3.37.5:*:*:*:*:*:*:*
+  - cpe:2.3:a:ash-hq:ash_framework:3.37.6:*:*:*:*:*:*:*
+  - cpe:2.3:a:ash-hq:ash_framework:3.37.7:*:*:*:*:*:*:*
   - cpe:2.3:a:ash-hq:ash_framework:3.4.0:*:*:*:*:*:*:*
   - cpe:2.3:a:ash-hq:ash_framework:3.4.1:*:*:*:*:*:*:*
   - cpe:2.3:a:ash-hq:ash_framework:3.4.10:*:*:*:*:*:*:*

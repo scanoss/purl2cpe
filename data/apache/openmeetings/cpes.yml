@@ -38,3 +38,4 @@ cpes:
   - cpe:2.3:a:apache:openmeetings:6.3.0:*:*:*:*:*:*:*
   - cpe:2.3:a:apache:openmeetings:7.0.0:*:*:*:*:*:*:*
   - cpe:2.3:a:apache:openmeetings:8.0.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:apache:openmeetings:9.1.0:*:*:*:*:*:*:*

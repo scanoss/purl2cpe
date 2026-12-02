@@ -1,4 +1,5 @@
 cpes:
+  - cpe:2.3:a:libproxy_project:libproxy:-:*:*:*:*:*:*:*
   - cpe:2.3:a:libproxy_project:libproxy:0.2.2:*:*:*:*:*:*:*
   - cpe:2.3:a:libproxy_project:libproxy:0.2.3:*:*:*:*:*:*:*
   - cpe:2.3:a:libproxy_project:libproxy:0.3.0:*:*:*:*:*:*:*

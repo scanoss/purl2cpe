@@ -1,5 +1,6 @@
 cpes:
   - cpe:2.3:a:redhat:freeipa:*:*:*:*:*:*:*:*
+  - cpe:2.3:a:redhat:freeipa:-:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:freeipa:0.99:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:freeipa:0.99698-20080228:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:freeipa:0.99698641-20080218:*:*:*:*:*:*:*

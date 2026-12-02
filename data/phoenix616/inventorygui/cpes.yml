@@ -1,2 +1,6 @@
 cpes:
   - cpe:2.3:a:phoenix616:inventorygui:*:*:*:*:*:*:*:*
+  - cpe:2.3:a:phoenix616:inventorygui:1.6.1:snapshot:*:*:*:*:*:*
+  - cpe:2.3:a:phoenix616:inventorygui:1.6.2:snapshot:*:*:*:*:*:*
+  - cpe:2.3:a:phoenix616:inventorygui:1.6.3:snapshot:*:*:*:*:*:*
+  - cpe:2.3:a:phoenix616:inventorygui:1.6.4:snapshot:*:*:*:*:*:*
