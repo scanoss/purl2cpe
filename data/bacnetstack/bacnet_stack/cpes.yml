@@ -83,5 +83,7 @@ cpes:
   - cpe:2.3:a:bacnetstack:bacnet_stack:1.5.0:rc1:*:*:*:*:*:*
   - cpe:2.3:a:bacnetstack:bacnet_stack:1.5.0:rc2:*:*:*:*:*:*
   - cpe:2.3:a:bacnetstack:bacnet_stack:1.5.0:rc3:*:*:*:*:*:*
+  - cpe:2.3:a:bacnetstack:bacnet_stack:1.6.0:-:*:*:*:*:*:*
+  - cpe:2.3:a:bacnetstack:bacnet_stack:1.6.0:rc1:*:*:*:*:*:*
   - cpe:2.3:a:bacnetstack:bacnet_stack:*:rc2:*:*:*:*:*:*
   - cpe:2.3:a:bacnetstack:bacnet_stack:*:rc4:*:*:*:*:*:*

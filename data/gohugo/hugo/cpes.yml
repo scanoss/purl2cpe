@@ -590,6 +590,9 @@ cpes:
   - cpe:2.3:a:gohugo:hugo:0.166.0:*:*:*:*:linux:*:*
   - cpe:2.3:a:gohugo:hugo:0.166.0:*:*:*:*:macos:*:*
   - cpe:2.3:a:gohugo:hugo:0.166.0:*:*:*:*:windows:*:*
+  - cpe:2.3:a:gohugo:hugo:0.167.0:*:*:*:*:linux:*:*
+  - cpe:2.3:a:gohugo:hugo:0.167.0:*:*:*:*:macos:*:*
+  - cpe:2.3:a:gohugo:hugo:0.167.0:*:*:*:*:windows:*:*
   - cpe:2.3:a:gohugo:hugo:0.16:*:*:*:*:linux:*:*
   - cpe:2.3:a:gohugo:hugo:0.16:*:*:*:*:macos:*:*
   - cpe:2.3:a:gohugo:hugo:0.16:*:*:*:*:windows:*:*
