@@ -7,6 +7,7 @@ cpes:
   - cpe:2.3:a:acymailing:acymailing:10.10.2:*:*:*:-:joomla\!:*:*
   - cpe:2.3:a:acymailing:acymailing:10.1.0:*:*:*:-:joomla\!:*:*
   - cpe:2.3:a:acymailing:acymailing:10.11.0:*:*:*:-:joomla\!:*:*
+  - cpe:2.3:a:acymailing:acymailing:10.11.1:*:*:*:-:joomla\!:*:*
   - cpe:2.3:a:acymailing:acymailing:10.1.1:*:*:*:-:joomla\!:*:*
   - cpe:2.3:a:acymailing:acymailing:10.1.2:*:*:*:-:joomla\!:*:*
   - cpe:2.3:a:acymailing:acymailing:10.1.3:*:*:*:-:joomla\!:*:*
@@ -42,6 +43,7 @@ cpes:
   - cpe:2.3:a:acymailing:acymailing:10.9.0:*:*:*:-:joomla\!:*:*
   - cpe:2.3:a:acymailing:acymailing:10.9.1:*:*:*:-:joomla\!:*:*
   - cpe:2.3:a:acymailing:acymailing:1.1.0:*:*:*:-:joomla\!:*:*
+  - cpe:2.3:a:acymailing:acymailing:11.1.0:*:*:*:enterprise:joomla\!:*:*
   - cpe:2.3:a:acymailing:acymailing:1.1.1:*:*:*:-:joomla\!:*:*
   - cpe:2.3:a:acymailing:acymailing:1.1.2:*:*:*:-:joomla\!:*:*
   - cpe:2.3:a:acymailing:acymailing:1.1.3:*:*:*:-:joomla\!:*:*
@@ -427,7 +429,9 @@ cpes:
   - cpe:2.3:a:acymailing:acymailing:9.7.2:*:*:*:-:joomla\!:*:*
   - cpe:2.3:a:acymailing:acymailing:9.7.2:*:*:*:*:wordpress:*:*
   - cpe:2.3:a:acymailing:acymailing:9.8.0:*:*:*:-:joomla\!:*:*
+  - cpe:2.3:a:acymailing:acymailing:9.8.0:*:*:*:*:wordpress:*:*
   - cpe:2.3:a:acymailing:acymailing:9.8.1:*:*:*:-:joomla\!:*:*
+  - cpe:2.3:a:acymailing:acymailing:9.8.1:*:*:*:*:wordpress:*:*
   - cpe:2.3:a:acymailing:acymailing:9.9.0:*:*:*:-:joomla\!:*:*
   - cpe:2.3:a:acymailing:acymailing:9.9.1:*:*:*:-:joomla\!:*:*
   - cpe:2.3:a:acymailing:acymailing:9.9.2:*:*:*:-:joomla\!:*:*

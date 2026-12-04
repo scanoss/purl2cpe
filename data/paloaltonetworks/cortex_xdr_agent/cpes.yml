@@ -112,6 +112,8 @@ cpes:
   - cpe:2.3:a:paloaltonetworks:cortex_xdr_agent:8.4.0:*:*:*:-:*:*:*
   - cpe:2.3:a:paloaltonetworks:cortex_xdr_agent:8.4.1:-:*:*:-:*:*:*
   - cpe:2.3:a:paloaltonetworks:cortex_xdr_agent:8.4.1:hf:*:*:-:*:*:*
+  - cpe:2.3:a:paloaltonetworks:cortex_xdr_agent:8.7.0:*:*:*:critical_environment:*:*:*
+  - cpe:2.3:a:paloaltonetworks:cortex_xdr_agent:8.7.101:*:*:*:critical_environment:*:*:*
   - cpe:2.3:a:paloaltonetworks:cortex_xdr_agent:8.9.0:-:*:*:-:*:*:*
   - cpe:2.3:a:paloaltonetworks:cortex_xdr_agent:9.0.0:-:*:*:-:*:*:*
   - cpe:2.3:a:paloaltonetworks:cortex_xdr_agent:*:*:*:*:content_update:*:*:*

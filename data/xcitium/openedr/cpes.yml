@@ -1,2 +1,3 @@
 cpes:
+  - cpe:2.3:a:xcitium:openedr:-:*:*:*:*:*:*:*
   - cpe:2.3:a:xcitium:openedr:2.5.1.0:*:*:*:*:*:*:*

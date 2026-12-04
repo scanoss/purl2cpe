@@ -1,4 +1,19 @@
 cpes:
+  - cpe:2.3:a:addressable_project:addressable:2.0.0:*:*:*:*:ruby:*:*
+  - cpe:2.3:a:addressable_project:addressable:2.0.1:*:*:*:*:ruby:*:*
+  - cpe:2.3:a:addressable_project:addressable:2.0.2:*:*:*:*:ruby:*:*
+  - cpe:2.3:a:addressable_project:addressable:2.1.0:*:*:*:*:ruby:*:*
+  - cpe:2.3:a:addressable_project:addressable:2.1.1:*:*:*:*:ruby:*:*
+  - cpe:2.3:a:addressable_project:addressable:2.1.2:*:*:*:*:ruby:*:*
+  - cpe:2.3:a:addressable_project:addressable:2.2.0:*:*:*:*:ruby:*:*
+  - cpe:2.3:a:addressable_project:addressable:2.2.1:*:*:*:*:ruby:*:*
+  - cpe:2.3:a:addressable_project:addressable:2.2.2:*:*:*:*:ruby:*:*
+  - cpe:2.3:a:addressable_project:addressable:2.2.3:*:*:*:*:ruby:*:*
+  - cpe:2.3:a:addressable_project:addressable:2.2.4:*:*:*:*:ruby:*:*
+  - cpe:2.3:a:addressable_project:addressable:2.2.5:*:*:*:*:ruby:*:*
+  - cpe:2.3:a:addressable_project:addressable:2.2.6:*:*:*:*:ruby:*:*
+  - cpe:2.3:a:addressable_project:addressable:2.2.7:*:*:*:*:ruby:*:*
+  - cpe:2.3:a:addressable_project:addressable:2.2.8:*:*:*:*:ruby:*:*
   - cpe:2.3:a:addressable_project:addressable:2.3.0:*:*:*:*:ruby:*:*
   - cpe:2.3:a:addressable_project:addressable:2.3.1:*:*:*:*:ruby:*:*
   - cpe:2.3:a:addressable_project:addressable:2.3.2:*:*:*:*:ruby:*:*
@@ -25,3 +40,6 @@ cpes:
   - cpe:2.3:a:addressable_project:addressable:2.8.7:*:*:*:*:ruby:*:*
   - cpe:2.3:a:addressable_project:addressable:2.8.8:*:*:*:*:ruby:*:*
   - cpe:2.3:a:addressable_project:addressable:2.8.9:*:*:*:*:ruby:*:*
+  - cpe:2.3:a:addressable_project:addressable:2.9.0:*:*:*:*:ruby:*:*
+  - cpe:2.3:a:addressable_project:addressable:2.9.1:*:*:*:*:ruby:*:*
+  - cpe:2.3:a:addressable_project:addressable:2.9.2:*:*:*:*:ruby:*:*

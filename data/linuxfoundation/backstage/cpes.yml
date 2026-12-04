@@ -126,6 +126,7 @@ cpes:
   - cpe:2.3:a:linuxfoundation:backstage:0.51.0:*:*:*:*:*:*:*
   - cpe:2.3:a:linuxfoundation:backstage:0.51.1:*:*:*:*:*:*:*
   - cpe:2.3:a:linuxfoundation:backstage:0.51.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:linuxfoundation:backstage:0.5.15:*:*:*:*:*:*:*
   - cpe:2.3:a:linuxfoundation:backstage:0.52.0:*:*:*:*:*:*:*
   - cpe:2.3:a:linuxfoundation:backstage:0.52.1:*:*:*:*:*:*:*
   - cpe:2.3:a:linuxfoundation:backstage:0.53.0:*:*:*:*:*:*:*
@@ -221,11 +222,13 @@ cpes:
   - cpe:2.3:a:linuxfoundation:backstage:1.14.0:next2:*:*:*:*:*:*
   - cpe:2.3:a:linuxfoundation:backstage:1.14.1:*:*:*:*:*:*:*
   - cpe:2.3:a:linuxfoundation:backstage:1.14.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:linuxfoundation:backstage:1.14.6:*:*:*:*:*:*:*
   - cpe:2.3:a:linuxfoundation:backstage:1.15.0:-:*:*:*:*:*:*
   - cpe:2.3:a:linuxfoundation:backstage:1.15.0:next0:*:*:*:*:*:*
   - cpe:2.3:a:linuxfoundation:backstage:1.15.0:next1:*:*:*:*:*:*
   - cpe:2.3:a:linuxfoundation:backstage:1.15.0:next2:*:*:*:*:*:*
   - cpe:2.3:a:linuxfoundation:backstage:1.15.0:next3:*:*:*:*:*:*
+  - cpe:2.3:a:linuxfoundation:backstage:1.15.4:*:*:*:*:*:*:*
   - cpe:2.3:a:linuxfoundation:backstage:1.16.0:-:*:*:*:*:*:*
   - cpe:2.3:a:linuxfoundation:backstage:1.16.0:next0:*:*:*:*:*:*
   - cpe:2.3:a:linuxfoundation:backstage:1.16.0:next1:*:*:*:*:*:*

@@ -103,4 +103,5 @@ cpes:
   - cpe:2.3:a:oracle:graalvm:23.0.13.1:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:graalvm:23.1.12.1:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:graalvm:25.0.4.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:oracle:graalvm:25.0.4.1:*:*:*:-:*:*:*
   - cpe:2.3:a:oracle:graalvm:25.0.4.1:*:*:*:enterprise:*:*:*

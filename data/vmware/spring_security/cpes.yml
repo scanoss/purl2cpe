@@ -359,6 +359,7 @@ cpes:
   - cpe:2.3:a:vmware:spring_security:6.4.16:*:*:*:*:*:*:*
   - cpe:2.3:a:vmware:spring_security:6.4.17:*:*:*:*:*:*:*
   - cpe:2.3:a:vmware:spring_security:6.4.18:*:*:*:*:*:*:*
+  - cpe:2.3:a:vmware:spring_security:6.4.19:*:*:*:*:*:*:*
   - cpe:2.3:a:vmware:spring_security:6.4.2:*:*:*:*:*:*:*
   - cpe:2.3:a:vmware:spring_security:6.4.3:*:*:*:*:*:*:*
   - cpe:2.3:a:vmware:spring_security:6.4.4:*:*:*:*:*:*:*
@@ -375,6 +376,7 @@ cpes:
   - cpe:2.3:a:vmware:spring_security:6.5.10:*:*:*:*:*:*:*
   - cpe:2.3:a:vmware:spring_security:6.5.10.2:*:*:*:*:*:*:*
   - cpe:2.3:a:vmware:spring_security:6.5.11:*:*:*:*:*:*:*
+  - cpe:2.3:a:vmware:spring_security:6.5.12:*:*:*:*:*:*:*
   - cpe:2.3:a:vmware:spring_security:6.5.2:*:*:*:*:*:*:*
   - cpe:2.3:a:vmware:spring_security:6.5.3:*:*:*:*:*:*:*
   - cpe:2.3:a:vmware:spring_security:6.5.4:*:*:*:*:*:*:*
@@ -398,6 +400,7 @@ cpes:
   - cpe:2.3:a:vmware:spring_security:7.0.5.1:*:*:*:*:*:*:*
   - cpe:2.3:a:vmware:spring_security:7.0.6:*:*:*:*:*:*:*
   - cpe:2.3:a:vmware:spring_security:7.0.6.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:vmware:spring_security:7.0.7:*:*:*:*:*:*:*
   - cpe:2.3:a:vmware:spring_security:7.1.0:-:*:*:*:*:*:*
   - cpe:2.3:a:vmware:spring_security:7.1.0.1:*:*:*:*:*:*:*
   - cpe:2.3:a:vmware:spring_security:7.1.0:milestone1:*:*:*:*:*:*
@@ -407,3 +410,4 @@ cpes:
   - cpe:2.3:a:vmware:spring_security:7.1.0:millstone2:*:*:*:*:*:*
   - cpe:2.3:a:vmware:spring_security:7.1.0:millstone3:*:*:*:*:*:*
   - cpe:2.3:a:vmware:spring_security:7.1.0:rc1:*:*:*:*:*:*
+  - cpe:2.3:a:vmware:spring_security:7.1.1:*:*:*:*:*:*:*
