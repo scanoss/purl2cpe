@@ -387,3 +387,35 @@ cpes:
   - cpe:2.3:a:citeum:opencti:7.260710.0:*:*:*:*:*:*:*
   - cpe:2.3:a:citeum:opencti:7.260715.0:*:*:*:*:*:*:*
   - cpe:2.3:a:citeum:opencti:7.260722.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:citeum:opencti:7.260728.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:citeum:opencti:7.260803.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:citeum:opencti:7.260807.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:citeum:opencti:7.260811.0:-:*:*:*:*:*:*
+  - cpe:2.3:a:citeum:opencti:7.260811.0:lts1:*:*:*:*:*:*
+  - cpe:2.3:a:citeum:opencti:7.260811.0:lts2:*:*:*:*:*:*
+  - cpe:2.3:a:citeum:opencti:7.260817.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:citeum:opencti:7.260824.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:citeum:opencti:7.260828.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:citeum:opencti:7.260901.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:citeum:opencti:7.260902.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:citeum:opencti:7.260904.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:citeum:opencti:7.260907.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:citeum:opencti:7.260910.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:citeum:opencti:7.260914.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:citeum:opencti:7.260917.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:citeum:opencti:7.260921.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:citeum:opencti:7.260928.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:citeum:opencti:7.260928.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:citeum:opencti:7.260930.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:citeum:opencti:7.261002.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:citeum:opencti:7.261008.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:citeum:opencti:7.261014.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:citeum:opencti:7.261016.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:citeum:opencti:7.261019.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:citeum:opencti:7.261021.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:citeum:opencti:7.261021.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:citeum:opencti:7.261023.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:citeum:opencti:7.261023.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:citeum:opencti:7.261026.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:citeum:opencti:7.261030.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:citeum:opencti:7.261030.1:*:*:*:*:*:*:*

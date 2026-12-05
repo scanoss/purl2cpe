@@ -1,4 +1,5 @@
 cpes:
+  - cpe:2.3:a:apache:knox:*:*:*:*:*:*:*:*
   - cpe:2.3:a:apache:knox:0.10.0:*:*:*:*:*:*:*
   - cpe:2.3:a:apache:knox:0.11.0:*:*:*:*:*:*:*
   - cpe:2.3:a:apache:knox:0.2.0:*:*:*:*:*:*:*

@@ -104,6 +104,7 @@ cpes:
   - cpe:2.3:a:openfga:helm_charts:0.2.8:*:*:*:*:openfga:*:*
   - cpe:2.3:a:openfga:helm_charts:0.2.9:*:*:*:*:openfga:*:*
   - cpe:2.3:a:openfga:helm_charts:0.3.0:*:*:*:*:openfga:*:*
+  - cpe:2.3:a:openfga:helm_charts:0.3.10:*:*:*:*:openfga:*:*
   - cpe:2.3:a:openfga:helm_charts:0.3.1:*:*:*:*:openfga:*:*
   - cpe:2.3:a:openfga:helm_charts:0.3.2:*:*:*:*:openfga:*:*
   - cpe:2.3:a:openfga:helm_charts:0.3.3:*:*:*:*:openfga:*:*
@@ -112,3 +113,4 @@ cpes:
   - cpe:2.3:a:openfga:helm_charts:0.3.6:*:*:*:*:openfga:*:*
   - cpe:2.3:a:openfga:helm_charts:0.3.7:*:*:*:*:openfga:*:*
   - cpe:2.3:a:openfga:helm_charts:0.3.8:*:*:*:*:openfga:*:*
+  - cpe:2.3:a:openfga:helm_charts:0.3.9:*:*:*:*:openfga:*:*

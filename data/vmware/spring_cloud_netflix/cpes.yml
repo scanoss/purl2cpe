@@ -1,4 +1,5 @@
 cpes:
+  - cpe:2.3:a:vmware:spring_cloud_netflix:*:*:*:*:*:*:*:*
   - cpe:2.3:a:vmware:spring_cloud_netflix:2.1.0:*:*:*:*:*:*:*
   - cpe:2.3:a:vmware:spring_cloud_netflix:2.1.6:*:*:*:*:*:*:*
   - cpe:2.3:a:vmware:spring_cloud_netflix:2.2.0:*:*:*:*:*:*:*

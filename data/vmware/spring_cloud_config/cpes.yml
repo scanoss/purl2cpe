@@ -180,3 +180,4 @@ cpes:
   - cpe:2.3:a:vmware:spring_cloud_config:5.0.2:*:*:*:*:*:*:*
   - cpe:2.3:a:vmware:spring_cloud_config:5.0.3:*:*:*:*:*:*:*
   - cpe:2.3:a:vmware:spring_cloud_config:5.0.4:*:*:*:*:*:*:*
+  - cpe:2.3:a:vmware:spring_cloud_config:5.0.5:*:*:*:*:*:*:*

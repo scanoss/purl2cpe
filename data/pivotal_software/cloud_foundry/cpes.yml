@@ -1,4 +1,5 @@
 cpes:
+  - cpe:2.3:a:pivotal_software:cloud_foundry:-:*:*:*:*:*:*:*
   - cpe:2.3:a:pivotal_software:cloud_foundry:208:*:*:*:*:*:*:*
   - cpe:2.3:a:pivotal_software:cloud_foundry:209:*:*:*:*:*:*:*
   - cpe:2.3:a:pivotal_software:cloud_foundry:210:*:*:*:*:*:*:*

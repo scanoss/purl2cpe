@@ -228,6 +228,8 @@ cpes:
   - cpe:2.3:a:saltstack:salt:3006.0:rc2:*:*:*:*:*:*
   - cpe:2.3:a:saltstack:salt:3006.0:rc3:*:*:*:*:*:*
   - cpe:2.3:a:saltstack:salt:3006.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:saltstack:salt:3006.12:*:*:*:*:*:*:*
   - cpe:2.3:a:saltstack:salt:3006.2:*:*:*:*:*:*:*
   - cpe:2.3:a:saltstack:salt:3006.3:*:*:*:*:*:*:*
   - cpe:2.3:a:saltstack:salt:3007.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:saltstack:salt:3007.4:*:*:*:*:*:*:*
