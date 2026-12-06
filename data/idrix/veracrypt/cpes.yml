@@ -37,4 +37,21 @@ cpes:
   - cpe:2.3:a:idrix:veracrypt:1.24:update6:*:*:*:*:*:*
   - cpe:2.3:a:idrix:veracrypt:1.24:update7:*:*:*:*:*:*
   - cpe:2.3:a:idrix:veracrypt:1.24:update8:*:*:*:*:*:*
+  - cpe:2.3:a:idrix:veracrypt:1.25.4:*:*:*:*:*:*:*
+  - cpe:2.3:a:idrix:veracrypt:1.25.7:*:*:*:*:*:*:*
+  - cpe:2.3:a:idrix:veracrypt:1.25.9:*:*:*:*:*:*:*
+  - cpe:2.3:a:idrix:veracrypt:1.26.14:*:*:*:*:*:*:*
+  - cpe:2.3:a:idrix:veracrypt:1.26.15:*:*:*:*:*:*:*
+  - cpe:2.3:a:idrix:veracrypt:1.26.18:*:*:*:*:*:*:*
+  - cpe:2.3:a:idrix:veracrypt:1.26.19:*:*:*:*:*:*:*
+  - cpe:2.3:a:idrix:veracrypt:1.26.20:*:*:*:*:*:*:*
+  - cpe:2.3:a:idrix:veracrypt:1.26.24:*:*:*:*:*:*:*
+  - cpe:2.3:a:idrix:veracrypt:1.26.28:beta:*:*:*:*:*:*
+  - cpe:2.3:a:idrix:veracrypt:1.26.28:beta2:*:*:*:*:*:*
+  - cpe:2.3:a:idrix:veracrypt:1.26.28:beta3:*:*:*:*:*:*
+  - cpe:2.3:a:idrix:veracrypt:1.26.28:beta4:*:*:*:*:*:*
   - cpe:2.3:a:idrix:veracrypt:1.26.29:*:*:*:*:*:*:*
+  - cpe:2.3:a:idrix:veracrypt:1.26.30:*:*:*:*:*:*:*
+  - cpe:2.3:a:idrix:veracrypt:1.26.31:*:*:*:*:*:*:*
+  - cpe:2.3:a:idrix:veracrypt:1.26.6:*:*:*:*:*:*:*
+  - cpe:2.3:a:idrix:veracrypt:1.26.7:*:*:*:*:*:*:*

@@ -121,4 +121,5 @@ cpes:
   - cpe:2.3:a:koajs:koa:3.0.3:*:*:*:*:node.js:*:*
   - cpe:2.3:a:koajs:koa:3.1.0:*:*:*:*:node.js:*:*
   - cpe:2.3:a:koajs:koa:3.1.1:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:koajs:koa:3.1.2:*:*:*:*:node.js:*:*
   - cpe:2.3:a:koajs:koa:*:*:*:*:*:node.js:*:*

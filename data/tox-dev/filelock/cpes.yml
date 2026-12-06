@@ -100,4 +100,5 @@ cpes:
   - cpe:2.3:a:tox-dev:filelock:4.0.0:*:*:*:*:python:*:*
   - cpe:2.3:a:tox-dev:filelock:4.0.9:*:*:*:*:python:*:*
   - cpe:2.3:a:tox-dev:filelock:4.1.0:*:*:*:*:python:*:*
+  - cpe:2.3:a:tox-dev:filelock:4.2.1:*:*:*:*:python:*:*
   - cpe:2.3:a:tox-dev:filelock:*:*:*:*:*:python:*:*

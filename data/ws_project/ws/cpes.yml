@@ -121,6 +121,7 @@ cpes:
   - cpe:2.3:a:ws_project:ws:6.2.1:*:*:*:*:node.js:*:*
   - cpe:2.3:a:ws_project:ws:6.2.2:*:*:*:*:node.js:*:*
   - cpe:2.3:a:ws_project:ws:6.2.3:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:ws_project:ws:6.2.4:*:*:*:*:node.js:*:*
   - cpe:2.3:a:ws_project:ws:7.0.0:*:*:*:*:node.js:*:*
   - cpe:2.3:a:ws_project:ws:7.0.1:*:*:*:*:node.js:*:*
   - cpe:2.3:a:ws_project:ws:7.1.0:*:*:*:*:node.js:*:*
@@ -143,6 +144,7 @@ cpes:
   - cpe:2.3:a:ws_project:ws:7.4.6:*:*:*:*:node.js:*:*
   - cpe:2.3:a:ws_project:ws:7.5.0:*:*:*:*:node.js:*:*
   - cpe:2.3:a:ws_project:ws:7.5.10:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:ws_project:ws:7.5.11:*:*:*:*:node.js:*:*
   - cpe:2.3:a:ws_project:ws:7.5.1:*:*:*:*:node.js:*:*
   - cpe:2.3:a:ws_project:ws:7.5.2:*:*:*:*:node.js:*:*
   - cpe:2.3:a:ws_project:ws:7.5.3:*:*:*:*:node.js:*:*
@@ -175,6 +177,7 @@ cpes:
   - cpe:2.3:a:ws_project:ws:8.20.0:*:*:*:*:node.js:*:*
   - cpe:2.3:a:ws_project:ws:8.20.1:*:*:*:*:node.js:*:*
   - cpe:2.3:a:ws_project:ws:8.2.0:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:ws_project:ws:8.21.0:*:*:*:*:node.js:*:*
   - cpe:2.3:a:ws_project:ws:8.2.1:*:*:*:*:node.js:*:*
   - cpe:2.3:a:ws_project:ws:8.2.2:*:*:*:*:node.js:*:*
   - cpe:2.3:a:ws_project:ws:8.2.3:*:*:*:*:node.js:*:*

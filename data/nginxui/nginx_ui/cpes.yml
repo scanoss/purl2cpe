@@ -219,3 +219,14 @@ cpes:
   - cpe:2.3:a:nginxui:nginx_ui:2.5.7:*:*:*:*:*:*:*
   - cpe:2.3:a:nginxui:nginx_ui:2.5.8:*:*:*:*:*:*:*
   - cpe:2.3:a:nginxui:nginx_ui:2.5.9:*:*:*:*:*:*:*
+  - cpe:2.3:a:nginxui:nginx_ui:2.6.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:nginxui:nginx_ui:2.6.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:nginxui:nginx_ui:2.6.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:nginxui:nginx_ui:2.6.3:*:*:*:*:*:*:*
+  - cpe:2.3:a:nginxui:nginx_ui:2.7.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:nginxui:nginx_ui:2.8.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:nginxui:nginx_ui:2.8.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:nginxui:nginx_ui:2.8.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:nginxui:nginx_ui:2.8.3:*:*:*:*:*:*:*
+  - cpe:2.3:a:nginxui:nginx_ui:2.8.4:*:*:*:*:*:*:*
+  - cpe:2.3:a:nginxui:nginx_ui:2.9.0:*:*:*:*:*:*:*

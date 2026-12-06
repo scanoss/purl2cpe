@@ -99,9 +99,23 @@ cpes:
   - cpe:2.3:a:sidorares:mysql2:3.0.0:-:*:*:*:node.js:*:*
   - cpe:2.3:a:sidorares:mysql2:3.0.0:rc1:*:*:*:node.js:*:*
   - cpe:2.3:a:sidorares:mysql2:3.0.1:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:sidorares:mysql2:3.10.0:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:sidorares:mysql2:3.10.1:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:sidorares:mysql2:3.10.2:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:sidorares:mysql2:3.10.3:*:*:*:*:node.js:*:*
   - cpe:2.3:a:sidorares:mysql2:3.1.0:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:sidorares:mysql2:3.11.0:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:sidorares:mysql2:3.11.1:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:sidorares:mysql2:3.11.2:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:sidorares:mysql2:3.11.3:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:sidorares:mysql2:3.11.4:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:sidorares:mysql2:3.11.5:*:*:*:*:node.js:*:*
   - cpe:2.3:a:sidorares:mysql2:3.1.1:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:sidorares:mysql2:3.12.0:*:*:*:*:node.js:*:*
   - cpe:2.3:a:sidorares:mysql2:3.1.2:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:sidorares:mysql2:3.13.0:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:sidorares:mysql2:3.14.0:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:sidorares:mysql2:3.14.1:*:*:*:*:node.js:*:*
   - cpe:2.3:a:sidorares:mysql2:3.2.0:*:*:*:*:node.js:*:*
   - cpe:2.3:a:sidorares:mysql2:3.2.1:*:*:*:*:node.js:*:*
   - cpe:2.3:a:sidorares:mysql2:3.2.2:*:*:*:*:node.js:*:*
@@ -135,3 +149,9 @@ cpes:
   - cpe:2.3:a:sidorares:mysql2:3.9.1:*:*:*:*:node.js:*:*
   - cpe:2.3:a:sidorares:mysql2:3.9.2:*:*:*:*:node.js:*:*
   - cpe:2.3:a:sidorares:mysql2:3.9.3:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:sidorares:mysql2:3.9.4:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:sidorares:mysql2:3.9.5:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:sidorares:mysql2:3.9.6:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:sidorares:mysql2:3.9.7:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:sidorares:mysql2:3.9.8:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:sidorares:mysql2:3.9.9:*:*:*:*:node.js:*:*

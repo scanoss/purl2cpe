@@ -1,4 +1,5 @@
 cpes:
+  - cpe:2.3:a:tcpdf_project:tcpdf:*:*:*:*:*:*:*:*
   - cpe:2.3:a:tcpdf_project:tcpdf:5.9.121:*:*:*:*:*:*:*
   - cpe:2.3:a:tcpdf_project:tcpdf:5.9.122:*:*:*:*:*:*:*
   - cpe:2.3:a:tcpdf_project:tcpdf:5.9.123:*:*:*:*:*:*:*

@@ -1,4 +1,5 @@
 cpes:
+  - cpe:2.3:a:cookie_project:cookie:*:*:*:*:*:*:*:*
   - cpe:2.3:a:cookie_project:cookie:-:*:*:*:*:*:*:*
   - cpe:2.3:a:cookie_project:cookie:0.2.3:*:*:*:*:*:*:*
   - cpe:2.3:a:cookie_project:cookie:0.2.4:*:*:*:*:*:*:*

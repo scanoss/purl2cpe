@@ -35,6 +35,9 @@ cpes:
   - cpe:2.3:a:validator_project:validator:13.15.0:*:*:*:*:node.js:*:*
   - cpe:2.3:a:validator_project:validator:13.15.15:*:*:*:*:node.js:*:*
   - cpe:2.3:a:validator_project:validator:13.15.20:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:validator_project:validator:13.15.22:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:validator_project:validator:13.15.23:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:validator_project:validator:13.15.26:*:*:*:*:node.js:*:*
   - cpe:2.3:a:validator_project:validator:13.5.0:*:*:*:*:node.js:*:*
   - cpe:2.3:a:validator_project:validator:13.5.1:*:*:*:*:node.js:*:*
   - cpe:2.3:a:validator_project:validator:13.5.2:*:*:*:*:node.js:*:*

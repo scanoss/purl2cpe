@@ -259,3 +259,4 @@ cpes:
   - cpe:2.3:a:microsoft:powershell:7.6:preview3:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:powershell:7.6:preview4:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:powershell:7.7:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:powershell:7.7.0:rc1:*:*:*:*:*:*

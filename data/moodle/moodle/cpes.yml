@@ -582,3 +582,4 @@ cpes:
   - cpe:2.3:a:moodle:moodle:5.2.4:*:*:*:*:*:*:*
   - cpe:2.3:a:moodle:moodle:5.3.0:rc1:*:*:*:*:*:*
   - cpe:2.3:a:moodle:moodle:5.3.0:rc2:*:*:*:*:*:*
+  - cpe:2.3:a:moodle:moodle:5.3.1:*:*:*:*:*:*:*

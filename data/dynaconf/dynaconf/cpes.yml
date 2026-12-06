@@ -65,6 +65,7 @@ cpes:
   - cpe:2.3:a:dynaconf:dynaconf:3.2.10:*:*:*:*:python:*:*
   - cpe:2.3:a:dynaconf:dynaconf:3.2.11:*:*:*:*:python:*:*
   - cpe:2.3:a:dynaconf:dynaconf:3.2.12:*:*:*:*:python:*:*
+  - cpe:2.3:a:dynaconf:dynaconf:3.2.13:*:*:*:*:python:*:*
   - cpe:2.3:a:dynaconf:dynaconf:3.2.1:*:*:*:*:python:*:*
   - cpe:2.3:a:dynaconf:dynaconf:3.2.2:*:*:*:*:python:*:*
   - cpe:2.3:a:dynaconf:dynaconf:3.2.3:*:*:*:*:python:*:*
