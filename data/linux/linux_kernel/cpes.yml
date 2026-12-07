@@ -6806,6 +6806,8 @@ cpes:
   - cpe:2.3:o:linux:linux_kernel:-:*:*:*:*:*:arm32:*
   - cpe:2.3:o:linux:linux_kernel:*:*:*:*:*:*:arm64:*
   - cpe:2.3:o:linux:linux_kernel:c712ed63e9b33d9a282fbd92ce25c64918c3129f:*:*:*:*:*:*:*
+  - cpe:2.3:o:linux:linux_kernel:cf4b46ea392d75cc06800be7397d58d54453c6f3:*:*:*:*:*:*:*
+  - cpe:2.3:o:linux:linux_kernel:d2d2a1b6670bfac94a8b6a1fa9ce8b786cbe972e:*:*:*:*:*:*:*
   - cpe:2.3:o:linux:linux_kernel:f6104e9ae04462523c372928b1173766a771ef95:*:*:*:*:*:*:*
   - cpe:2.3:o:linux:linux_kernel:*:git-6:*:*:*:*:*:*
   - cpe:2.3:o:linux:linux_kernel:*:git9:*:*:*:*:*:*

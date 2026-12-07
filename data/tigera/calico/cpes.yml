@@ -235,6 +235,7 @@ cpes:
   - cpe:2.3:a:tigera:calico:3.21.6:*:*:*:enterprise:*:*:*
   - cpe:2.3:a:tigera:calico:3.21.6:*:*:*:open_source:*:*:*
   - cpe:2.3:a:tigera:calico:3.21.7:*:*:*:enterprise:*:*:*
+  - cpe:2.3:a:tigera:calico:3.21.8:*:*:*:enterprise:*:*:*
   - cpe:2.3:a:tigera:calico:3.2.1:*:*:*:enterprise:*:*:*
   - cpe:2.3:a:tigera:calico:3.2.1:*:*:*:open_source:*:*:*
   - cpe:2.3:a:tigera:calico:3.22.0:*:*:*:open_source:*:*:*
@@ -246,6 +247,7 @@ cpes:
   - cpe:2.3:a:tigera:calico:3.22.3:*:*:*:open_source:*:*:*
   - cpe:2.3:a:tigera:calico:3.22.4:*:*:*:enterprise:*:*:*
   - cpe:2.3:a:tigera:calico:3.22.4:*:*:*:open_source:*:*:*
+  - cpe:2.3:a:tigera:calico:3.22.5:*:*:*:enterprise:*:*:*
   - cpe:2.3:a:tigera:calico:3.22.5:*:*:*:open_source:*:*:*
   - cpe:2.3:a:tigera:calico:3.2.2:*:*:*:open_source:*:*:*
   - cpe:2.3:a:tigera:calico:3.23.0:*:*:*:open_source:*:*:*

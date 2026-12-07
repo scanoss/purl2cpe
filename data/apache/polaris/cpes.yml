@@ -40,3 +40,6 @@ cpes:
   - cpe:2.3:a:apache:polaris:1.6.0:-:*:*:*:*:*:*
   - cpe:2.3:a:apache:polaris:1.6.0:rc0:*:*:*:*:*:*
   - cpe:2.3:a:apache:polaris:1.6.0:rc1:*:*:*:*:*:*
+  - cpe:2.3:a:apache:polaris:1.7.0:-:*:*:*:*:*:*
+  - cpe:2.3:a:apache:polaris:1.7.0:rc0:*:*:*:*:*:*
+  - cpe:2.3:a:apache:polaris:1.7.0:rc1:*:*:*:*:*:*
