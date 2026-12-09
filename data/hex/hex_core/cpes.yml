@@ -1,4 +1,5 @@
 cpes:
+  - cpe:2.3:a:hex:hex_core:*:*:*:*:*:*:*:*
   - cpe:2.3:a:hex:hex_core:0.1.0:*:*:*:*:*:*:*
   - cpe:2.3:a:hex:hex_core:0.10.0:*:*:*:*:*:*:*
   - cpe:2.3:a:hex:hex_core:0.10.1:*:*:*:*:*:*:*

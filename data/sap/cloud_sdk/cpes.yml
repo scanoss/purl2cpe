@@ -1,4 +1,5 @@
 cpes:
+  - cpe:2.3:a:sap:cloud_sdk:*:*:*:*:*:*:*:*
   - cpe:2.3:a:sap:cloud_sdk:1.17.3:*:*:*:*:java:*:*
   - cpe:2.3:a:sap:cloud_sdk:1.18.0:*:*:*:*:java:*:*
   - cpe:2.3:a:sap:cloud_sdk:1.18.1:*:*:*:*:java:*:*

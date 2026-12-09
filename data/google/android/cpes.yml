@@ -52,6 +52,7 @@ cpes:
   - cpe:2.3:o:google:android:17.0:-:*:*:*:*:*:*
   - cpe:2.3:o:google:android:17.0:qpr1:*:*:*:*:*:*
   - cpe:2.3:o:google:android:17.0:qpr2:*:*:*:*:*:*
+  - cpe:2.3:o:google:android:17-qpr2:*:*:*:*:*:*:*
   - cpe:2.3:o:google:android:2.0:*:*:*:*:*:*:*
   - cpe:2.3:o:google:android:2.0.1:*:*:*:*:*:*:*
   - cpe:2.3:o:google:android:2020-06-01:*:*:*:*:*:*:*

@@ -172,6 +172,10 @@ cpes:
   - cpe:2.3:a:redis:redis:6.2.19:*:*:*:*:*:*:*
   - cpe:2.3:a:redis:redis:6.2.2:*:*:*:*:*:*:*
   - cpe:2.3:a:redis:redis:6.2.20:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:6.2.21:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:6.2.22:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:6.2.23:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:6.2.24:*:*:*:*:*:*:*
   - cpe:2.3:a:redis:redis:6.2.3:*:*:*:*:*:*:*
   - cpe:2.3:a:redis:redis:6.2.4:*:*:*:*:*:*:*
   - cpe:2.3:a:redis:redis:6.2.5:*:*:*:*:*:*:*
@@ -206,6 +210,12 @@ cpes:
   - cpe:2.3:a:redis:redis:7.2.1:*:*:*:*:*:*:*
   - cpe:2.3:a:redis:redis:7.2.10:*:*:*:*:*:*:*
   - cpe:2.3:a:redis:redis:7.2.11:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:7.2.12:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:7.2.13:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:7.2.14:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:7.2.15:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:7.2.16:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:7.2.17:*:*:*:*:*:*:*
   - cpe:2.3:a:redis:redis:7.2.2:*:*:*:*:*:*:*
   - cpe:2.3:a:redis:redis:7.2.3:*:*:*:*:*:*:*
   - cpe:2.3:a:redis:redis:7.2.4:*:*:*:*:*:*:*
@@ -224,25 +234,67 @@ cpes:
   - cpe:2.3:a:redis:redis:7.4.4:*:*:*:*:*:*:*
   - cpe:2.3:a:redis:redis:7.4.5:*:*:*:*:*:*:*
   - cpe:2.3:a:redis:redis:7.4.6:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:7.4.9:*:*:*:*:*:*:*
   - cpe:2.3:a:redis:redis:8.0.0:-:*:*:*:*:*:*
   - cpe:2.3:a:redis:redis:8.0.1:*:*:*:*:*:*:*
   - cpe:2.3:a:redis:redis:8.0.2:*:*:*:*:*:*:*
   - cpe:2.3:a:redis:redis:8.0.3:*:*:*:*:*:*:*
   - cpe:2.3:a:redis:redis:8.0.4:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.0.5:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.0.6:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.10.0:-:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.10.0:rc1:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.10.0:rc2:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.10.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.10.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.10.3:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.10.4:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.12.0:-:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.12.0:rc1:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.12.0:rc2:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.12.0:rc3:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.12.1:*:*:*:*:*:*:*
   - cpe:2.3:a:redis:redis:8.2.0:-:*:*:*:*:*:*
   - cpe:2.3:a:redis:redis:8.2.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.2.10:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.2.11:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.2.12:*:*:*:*:*:*:*
   - cpe:2.3:a:redis:redis:8.2.2:*:*:*:*:*:*:*
   - cpe:2.3:a:redis:redis:8.2.3:*:*:*:*:*:*:*
   - cpe:2.3:a:redis:redis:8.2.4:*:*:*:*:*:*:*
   - cpe:2.3:a:redis:redis:8.2.5:*:*:*:*:*:*:*
   - cpe:2.3:a:redis:redis:8.2.6:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.2.7:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.2.8:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.2.9:*:*:*:*:*:*:*
   - cpe:2.3:a:redis:redis:8.4.0:-:*:*:*:*:*:*
   - cpe:2.3:a:redis:redis:8.4.0:rc1:*:*:*:*:*:*
   - cpe:2.3:a:redis:redis:8.4.1:*:*:*:*:*:*:*
   - cpe:2.3:a:redis:redis:8.4.2:*:*:*:*:*:*:*
   - cpe:2.3:a:redis:redis:8.4.3:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.4.4:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.4.5:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.4.6:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.4.7:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.4.8:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.4.9:*:*:*:*:*:*:*
   - cpe:2.3:a:redis:redis:8.6.0:-:*:*:*:*:*:*
   - cpe:2.3:a:redis:redis:8.6.0:rc1:*:*:*:*:*:*
   - cpe:2.3:a:redis:redis:8.6.1:*:*:*:*:*:*:*
   - cpe:2.3:a:redis:redis:8.6.2:*:*:*:*:*:*:*
   - cpe:2.3:a:redis:redis:8.6.3:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.6.4:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.6.5:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.6.6:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.6.7:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.6.8:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.6.9:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.8.0:-:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.8.0:m02:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.8.0:m03:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.8.0:rc1:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.8.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.8.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.8.3:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.8.4:*:*:*:*:*:*:*
+  - cpe:2.3:a:redis:redis:8.8.5:*:*:*:*:*:*:*

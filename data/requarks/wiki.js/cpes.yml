@@ -133,3 +133,25 @@ cpes:
   - cpe:2.3:a:requarks:wiki.js:2.5.313:*:*:*:*:*:*:*
   - cpe:2.3:a:requarks:wiki.js:2.5.314:*:*:*:*:*:*:*
   - cpe:2.3:a:requarks:wiki.js:2.5.80:*:*:*:*:*:*:*
+  - cpe:2.3:a:requarks:wiki.js:3.0.0:-:*:*:*:*:*:*
+  - cpe:2.3:a:requarks:wiki.js:3.0.0:alpha530:*:*:*:*:*:*
+  - cpe:2.3:a:requarks:wiki.js:3.0.0:beta537:*:*:*:*:*:*
+  - cpe:2.3:a:requarks:wiki.js:3.0.0:beta543:*:*:*:*:*:*
+  - cpe:2.3:a:requarks:wiki.js:3.0.0:beta550:*:*:*:*:*:*
+  - cpe:2.3:a:requarks:wiki.js:3.0.0:beta554:*:*:*:*:*:*
+  - cpe:2.3:a:requarks:wiki.js:3.0.0:beta561:*:*:*:*:*:*
+  - cpe:2.3:a:requarks:wiki.js:3.0.0:beta583:*:*:*:*:*:*
+  - cpe:2.3:a:requarks:wiki.js:3.0.0:beta605:*:*:*:*:*:*
+  - cpe:2.3:a:requarks:wiki.js:3.0.0:beta617:*:*:*:*:*:*
+  - cpe:2.3:a:requarks:wiki.js:3.0.0:beta628:*:*:*:*:*:*
+  - cpe:2.3:a:requarks:wiki.js:3.0.0:beta639:*:*:*:*:*:*
+  - cpe:2.3:a:requarks:wiki.js:3.0.0:beta651:*:*:*:*:*:*
+  - cpe:2.3:a:requarks:wiki.js:3.0.0:beta661:*:*:*:*:*:*
+  - cpe:2.3:a:requarks:wiki.js:3.0.0:beta672:*:*:*:*:*:*
+  - cpe:2.3:a:requarks:wiki.js:3.0.0:beta685:*:*:*:*:*:*
+  - cpe:2.3:a:requarks:wiki.js:3.0.0:beta705:*:*:*:*:*:*
+  - cpe:2.3:a:requarks:wiki.js:3.0.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:requarks:wiki.js:3.0.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:requarks:wiki.js:3.1.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:requarks:wiki.js:3.1.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:requarks:wiki.js:3.2.0:*:*:*:*:*:*:*

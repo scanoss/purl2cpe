@@ -1,2 +1,4 @@
 cpes:
   - cpe:2.3:a:spearman:unbounded-spsc:*:*:*:*:*:*:*:*
+  - cpe:2.3:a:spearman:unbounded-spsc:0.1.9:*:*:*:*:*:*:*
+  - cpe:2.3:a:spearman:unbounded-spsc:0.2.0:*:*:*:*:*:*:*

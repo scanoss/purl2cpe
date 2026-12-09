@@ -151,4 +151,11 @@ cpes:
   - cpe:2.3:a:lfedge:ekuiper:2.0.6:*:*:*:*:*:*:*
   - cpe:2.3:a:lfedge:ekuiper:2.0.7:*:*:*:*:*:*:*
   - cpe:2.3:a:lfedge:ekuiper:2.0.8:*:*:*:*:*:*:*
+  - cpe:2.3:a:lfedge:ekuiper:2.1.0:-:*:*:*:*:*:*
+  - cpe:2.3:a:lfedge:ekuiper:2.1.0:alpha1:*:*:*:*:*:*
+  - cpe:2.3:a:lfedge:ekuiper:2.1.0:alpha2:*:*:*:*:*:*
+  - cpe:2.3:a:lfedge:ekuiper:2.1.0:beta1:*:*:*:*:*:*
+  - cpe:2.3:a:lfedge:ekuiper:2.1.0:beta2:*:*:*:*:*:*
+  - cpe:2.3:a:lfedge:ekuiper:2.1.0:beta3:*:*:*:*:*:*
+  - cpe:2.3:a:lfedge:ekuiper:2.1.0:beta4:*:*:*:*:*:*
   - cpe:2.3:a:lfedge:ekuiper:2.1.5:*:*:*:*:*:*:*

@@ -42,6 +42,7 @@ cpes:
   - cpe:2.3:a:mobilenexthq:mobile_mcp:0.0.47:*:*:*:*:node.js:*:*
   - cpe:2.3:a:mobilenexthq:mobile_mcp:0.0.48:*:*:*:*:node.js:*:*
   - cpe:2.3:a:mobilenexthq:mobile_mcp:0.0.49:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:mobilenexthq:mobile_mcp:0.0.50:*:*:*:*:node.js:*:*
   - cpe:2.3:a:mobilenexthq:mobile_mcp:0.0.6:*:*:*:*:node.js:*:*
   - cpe:2.3:a:mobilenexthq:mobile_mcp:0.0.7:*:*:*:*:node.js:*:*
   - cpe:2.3:a:mobilenexthq:mobile_mcp:0.0.8:*:*:*:*:node.js:*:*
