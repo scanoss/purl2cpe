@@ -18,7 +18,14 @@ cpes:
   - cpe:2.3:a:nvidia:nemoclaw:0.0.23:*:*:*:*:*:*:*
   - cpe:2.3:a:nvidia:nemoclaw:0.0.24:*:*:*:*:*:*:*
   - cpe:2.3:a:nvidia:nemoclaw:0.0.25:*:*:*:*:*:*:*
+  - cpe:2.3:a:nvidia:nemoclaw:0.0.26:*:*:*:*:*:*:*
+  - cpe:2.3:a:nvidia:nemoclaw:0.0.27:*:*:*:*:*:*:*
+  - cpe:2.3:a:nvidia:nemoclaw:0.0.28:*:*:*:*:*:*:*
+  - cpe:2.3:a:nvidia:nemoclaw:0.0.29:*:*:*:*:*:*:*
   - cpe:2.3:a:nvidia:nemoclaw:0.0.3:*:*:*:*:*:*:*
+  - cpe:2.3:a:nvidia:nemoclaw:0.0.30:*:*:*:*:*:*:*
+  - cpe:2.3:a:nvidia:nemoclaw:0.0.31:*:*:*:*:*:*:*
+  - cpe:2.3:a:nvidia:nemoclaw:0.0.32:*:*:*:*:*:*:*
   - cpe:2.3:a:nvidia:nemoclaw:0.0.4:*:*:*:*:*:*:*
   - cpe:2.3:a:nvidia:nemoclaw:0.0.5:*:*:*:*:*:*:*
   - cpe:2.3:a:nvidia:nemoclaw:0.0.6:*:*:*:*:*:*:*
@@ -27,3 +34,4 @@ cpes:
   - cpe:2.3:a:nvidia:nemoclaw:0.0.7.2:*:*:*:*:*:*:*
   - cpe:2.3:a:nvidia:nemoclaw:0.0.8:*:*:*:*:*:*:*
   - cpe:2.3:a:nvidia:nemoclaw:0.0.9:*:*:*:*:*:*:*
+  - cpe:2.3:a:nvidia:nemoclaw:0-pre-0.0.1:*:*:*:*:*:*:*

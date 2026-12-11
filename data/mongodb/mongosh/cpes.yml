@@ -266,15 +266,28 @@ cpes:
   - cpe:2.3:a:mongodb:mongosh:2.0.2:-:*:*:*:*:*:*
   - cpe:2.3:a:mongodb:mongosh:2.0.2:draft0:*:*:*:*:*:*
   - cpe:2.3:a:mongodb:mongosh:2.1.0:-:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.10.0:-:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.10.0:draft0:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.10.0:draft1:*:*:*:*:*:*
   - cpe:2.3:a:mongodb:mongosh:2.1.0:draft0:*:*:*:*:*:*
   - cpe:2.3:a:mongodb:mongosh:2.1.0:draft1:*:*:*:*:*:*
   - cpe:2.3:a:mongodb:mongosh:2.1.1:-:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.11.0:-:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.11.0:draft0:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.11.0:draft1:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.11.1:-:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.11.1:draft0:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.11.1:draft1:*:*:*:*:*:*
   - cpe:2.3:a:mongodb:mongosh:2.1.1:draft0:*:*:*:*:*:*
   - cpe:2.3:a:mongodb:mongosh:2.1.2:-:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.12.0:-:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.12.0:draft0:*:*:*:*:*:*
   - cpe:2.3:a:mongodb:mongosh:2.1.2:draft0:*:*:*:*:*:*
   - cpe:2.3:a:mongodb:mongosh:2.1.2:draft1:*:*:*:*:*:*
   - cpe:2.3:a:mongodb:mongosh:2.1.2:draft2:*:*:*:*:*:*
   - cpe:2.3:a:mongodb:mongosh:2.1.3:-:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.13.0:-:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.13.0:draft0:*:*:*:*:*:*
   - cpe:2.3:a:mongodb:mongosh:2.1.3:draft0:*:*:*:*:*:*
   - cpe:2.3:a:mongodb:mongosh:2.1.3:draft1:*:*:*:*:*:*
   - cpe:2.3:a:mongodb:mongosh:2.1.3:draft2:*:*:*:*:*:*
@@ -371,6 +384,9 @@ cpes:
   - cpe:2.3:a:mongodb:mongosh:2.5.0:-:*:*:*:*:*:*
   - cpe:2.3:a:mongodb:mongosh:2.5.0:draft0:*:*:*:*:*:*
   - cpe:2.3:a:mongodb:mongosh:2.5.1:-:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.5.10:-:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.5.10:draft0:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.5.10:draft1:*:*:*:*:*:*
   - cpe:2.3:a:mongodb:mongosh:2.5.1:draft0:*:*:*:*:*:*
   - cpe:2.3:a:mongodb:mongosh:2.5.1:draft1:*:*:*:*:*:*
   - cpe:2.3:a:mongodb:mongosh:2.5.1:draft2:*:*:*:*:*:*
@@ -392,3 +408,38 @@ cpes:
   - cpe:2.3:a:mongodb:mongosh:2.5.8:-:*:*:*:*:*:*
   - cpe:2.3:a:mongodb:mongosh:2.5.8:draft0:*:*:*:*:*:*
   - cpe:2.3:a:mongodb:mongosh:2.5.8:draft1:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.5.9:-:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.5.9:draft0:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.6.0:-:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.6.0:draft0:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.7.0:-:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.7.0:draft0:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.7.0:draft1:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.7.0:draft2:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.7.0:draft3:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.7.0:draft4:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.7.0:draft5:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.8.0:-:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.8.0:draft0:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.8.0:draft1:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.8.0:draft2:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.8.1:-:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.8.1:draft0:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.8.2:-:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.8.2:draft0:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.8.2:draft1:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.8.2:draft2:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.8.3:-:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.8.3:draft0:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.8.3:draft1:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.8.3:draft2:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.8.3:draft3:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.9.0:-:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.9.0:draft0:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.9.1:-:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.9.1:draft0:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.9.2:-:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.9.2:draft0:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.9.2:draft1:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.9.2:draft2:*:*:*:*:*:*
+  - cpe:2.3:a:mongodb:mongosh:2.9.2:draft3:*:*:*:*:*:*

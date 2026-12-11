@@ -52,3 +52,4 @@ cpes:
   - cpe:2.3:a:elastic:elastic_cloud_on_kubernetes:3.3.2:*:*:*:*:*:*:*
   - cpe:2.3:a:elastic:elastic_cloud_on_kubernetes:3.4.0:*:*:*:*:*:*:*
   - cpe:2.3:a:elastic:elastic_cloud_on_kubernetes:3.4.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:elastic:elastic_cloud_on_kubernetes:3.5.0:*:*:*:*:*:*:*

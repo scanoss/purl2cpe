@@ -1080,6 +1080,7 @@ cpes:
   - cpe:2.3:a:rocket.chat:rocket.chat:7.13.4:*:*:*:*:*:*:*
   - cpe:2.3:a:rocket.chat:rocket.chat:7.13.5:*:*:*:*:*:*:*
   - cpe:2.3:a:rocket.chat:rocket.chat:7.13.6:*:*:*:*:*:*:*
+  - cpe:2.3:a:rocket.chat:rocket.chat:7.13.7:*:*:*:*:*:*:*
   - cpe:2.3:a:rocket.chat:rocket.chat:7.13.8:*:*:*:*:*:*:*
   - cpe:2.3:a:rocket.chat:rocket.chat:7.13.9:*:*:*:*:*:*:*
   - cpe:2.3:a:rocket.chat:rocket.chat:7.1.4:*:*:*:*:*:*:*
@@ -1219,6 +1220,7 @@ cpes:
   - cpe:2.3:a:rocket.chat:rocket.chat:8.1.5:*:*:*:*:*:*:*
   - cpe:2.3:a:rocket.chat:rocket.chat:8.1.6:*:*:*:*:*:*:*
   - cpe:2.3:a:rocket.chat:rocket.chat:8.1.7:*:*:*:*:*:*:*
+  - cpe:2.3:a:rocket.chat:rocket.chat:8.1.8:*:*:*:*:*:*:*
   - cpe:2.3:a:rocket.chat:rocket.chat:8.2.0:-:*:*:*:*:*:*
   - cpe:2.3:a:rocket.chat:rocket.chat:8.2.0:rc0:*:*:*:*:*:*
   - cpe:2.3:a:rocket.chat:rocket.chat:8.2.0:rc1:*:*:*:*:*:*
@@ -1266,6 +1268,9 @@ cpes:
   - cpe:2.3:a:rocket.chat:rocket.chat:8.5.1:*:*:*:*:*:*:*
   - cpe:2.3:a:rocket.chat:rocket.chat:8.5.2:*:*:*:*:*:*:*
   - cpe:2.3:a:rocket.chat:rocket.chat:8.5.3:*:*:*:*:*:*:*
+  - cpe:2.3:a:rocket.chat:rocket.chat:8.5.4:*:*:*:*:*:*:*
+  - cpe:2.3:a:rocket.chat:rocket.chat:8.5.5:*:*:*:*:*:*:*
+  - cpe:2.3:a:rocket.chat:rocket.chat:8.5.6:*:*:*:*:*:*:*
   - cpe:2.3:a:rocket.chat:rocket.chat:8.6.0:-:*:*:*:*:*:*
   - cpe:2.3:a:rocket.chat:rocket.chat:8.6.0:rc0:*:*:*:*:*:*
   - cpe:2.3:a:rocket.chat:rocket.chat:8.6.0:rc1:*:*:*:*:*:*
@@ -1273,6 +1278,9 @@ cpes:
   - cpe:2.3:a:rocket.chat:rocket.chat:8.6.0:rc3:*:*:*:*:*:*
   - cpe:2.3:a:rocket.chat:rocket.chat:8.6.1:*:*:*:*:*:*:*
   - cpe:2.3:a:rocket.chat:rocket.chat:8.6.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:rocket.chat:rocket.chat:8.6.3:*:*:*:*:*:*:*
+  - cpe:2.3:a:rocket.chat:rocket.chat:8.6.4:*:*:*:*:*:*:*
+  - cpe:2.3:a:rocket.chat:rocket.chat:8.6.5:*:*:*:*:*:*:*
   - cpe:2.3:a:rocket.chat:rocket.chat:8.7.0:-:*:*:*:*:*:*
   - cpe:2.3:a:rocket.chat:rocket.chat:8.7.0:rc0:*:*:*:*:*:*
   - cpe:2.3:a:rocket.chat:rocket.chat:8.7.0:rc1:*:*:*:*:*:*
@@ -1282,3 +1290,5 @@ cpes:
   - cpe:2.3:a:rocket.chat:rocket.chat:8.7.0:rc5:*:*:*:*:*:*
   - cpe:2.3:a:rocket.chat:rocket.chat:8.7.0:rc6:*:*:*:*:*:*
   - cpe:2.3:a:rocket.chat:rocket.chat:8.7.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:rocket.chat:rocket.chat:8.7.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:rocket.chat:rocket.chat:8.7.3:*:*:*:*:*:*:*

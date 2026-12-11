@@ -92,11 +92,37 @@ cpes:
   - cpe:2.3:a:evilmartians:imgproxy:3.16.0:*:*:*:*:*:*:*
   - cpe:2.3:a:evilmartians:imgproxy:3.16.1:*:*:*:*:*:*:*
   - cpe:2.3:a:evilmartians:imgproxy:3.17.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:3.18.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:3.18.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:3.18.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:3.19.0:*:*:*:*:*:*:*
   - cpe:2.3:a:evilmartians:imgproxy:3.2.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:3.20.0:*:*:*:*:*:*:*
   - cpe:2.3:a:evilmartians:imgproxy:3.2.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:3.21.0:*:*:*:*:*:*:*
   - cpe:2.3:a:evilmartians:imgproxy:3.2.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:3.22.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:3.23.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:3.24.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:3.24.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:3.25.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:3.26.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:3.26.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:3.27.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:3.27.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:3.27.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:3.28.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:3.29.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:3.29.1:*:*:*:*:*:*:*
   - cpe:2.3:a:evilmartians:imgproxy:3.3.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:3.30.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:3.30.1:*:*:*:*:*:*:*
   - cpe:2.3:a:evilmartians:imgproxy:3.3.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:3.31.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:3.31.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:3.31.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:3.31.3:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:3.31.4:*:*:*:*:*:*:*
   - cpe:2.3:a:evilmartians:imgproxy:3.3.2:*:*:*:*:*:*:*
   - cpe:2.3:a:evilmartians:imgproxy:3.3.3:*:*:*:*:*:*:*
   - cpe:2.3:a:evilmartians:imgproxy:3.4.0:*:*:*:*:*:*:*
@@ -108,3 +134,22 @@ cpes:
   - cpe:2.3:a:evilmartians:imgproxy:3.7.2:*:*:*:*:*:*:*
   - cpe:2.3:a:evilmartians:imgproxy:3.8.0:*:*:*:*:*:*:*
   - cpe:2.3:a:evilmartians:imgproxy:3.9.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:4.0.0:-:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:4.0.0:beta0:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:4.0.0:beta1:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:4.0.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:4.0.10:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:4.0.11:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:4.0.12:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:4.0.13:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:4.0.14:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:4.0.15:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:4.0.16:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:4.0.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:4.0.3:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:4.0.4:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:4.0.5:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:4.0.6:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:4.0.7:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:4.0.8:*:*:*:*:*:*:*
+  - cpe:2.3:a:evilmartians:imgproxy:4.0.9:*:*:*:*:*:*:*

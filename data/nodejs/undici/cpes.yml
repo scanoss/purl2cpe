@@ -199,6 +199,7 @@ cpes:
   - cpe:2.3:a:nodejs:undici:6.27.0:*:*:*:*:node.js:*:*
   - cpe:2.3:a:nodejs:undici:6.28.0:*:*:*:*:node.js:*:*
   - cpe:2.3:a:nodejs:undici:6.28.1:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:nodejs:undici:6.29.0:*:*:*:*:node.js:*:*
   - cpe:2.3:a:nodejs:undici:6.29.2:*:*:*:*:node.js:*:*
   - cpe:2.3:a:nodejs:undici:6.3.0:*:*:*:*:node.js:*:*
   - cpe:2.3:a:nodejs:undici:6.4.0:*:*:*:*:node.js:*:*
@@ -260,6 +261,7 @@ cpes:
   - cpe:2.3:a:nodejs:undici:7.28.0:*:*:*:*:node.js:*:*
   - cpe:2.3:a:nodejs:undici:7.29.0:*:*:*:*:node.js:*:*
   - cpe:2.3:a:nodejs:undici:7.29.1:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:nodejs:undici:7.30.0:*:*:*:*:node.js:*:*
   - cpe:2.3:a:nodejs:undici:7.30.2:*:*:*:*:node.js:*:*
   - cpe:2.3:a:nodejs:undici:7.30.3:*:*:*:*:node.js:*:*
   - cpe:2.3:a:nodejs:undici:7.3.0:*:*:*:*:node.js:*:*
@@ -277,6 +279,9 @@ cpes:
   - cpe:2.3:a:nodejs:undici:8.10.1:*:*:*:*:node.js:*:*
   - cpe:2.3:a:nodejs:undici:8.10.2:*:*:*:*:node.js:*:*
   - cpe:2.3:a:nodejs:undici:8.1.0:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:nodejs:undici:8.11.1:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:nodejs:undici:8.12.0:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:nodejs:undici:8.12.1:*:*:*:*:node.js:*:*
   - cpe:2.3:a:nodejs:undici:8.12.3:*:*:*:*:node.js:*:*
   - cpe:2.3:a:nodejs:undici:8.12.4:*:*:*:*:node.js:*:*
   - cpe:2.3:a:nodejs:undici:8.13.0:*:*:*:*:node.js:*:*

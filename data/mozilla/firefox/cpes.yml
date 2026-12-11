@@ -513,6 +513,11 @@ cpes:
   - cpe:2.3:a:mozilla:firefox:153.3.0:*:*:*:esr:*:*:*
   - cpe:2.3:a:mozilla:firefox:153.4.0:*:*:*:esr:*:*:*
   - cpe:2.3:a:mozilla:firefox:153.5.0:*:*:*:esr:*:*:*
+  - cpe:2.3:a:mozilla:firefox:153.5.1:*:*:*:esr:*:*:*
+  - cpe:2.3:a:mozilla:firefox:153.6.0:*:*:*:esr:*:*:*
+  - cpe:2.3:a:mozilla:firefox:153.7.0:*:*:*:esr:*:*:*
+  - cpe:2.3:a:mozilla:firefox:153.8.0:*:*:*:esr:*:*:*
+  - cpe:2.3:a:mozilla:firefox:153.9.0:*:*:*:esr:*:*:*
   - cpe:2.3:a:mozilla:firefox:1.5.4:*:*:*:*:*:*:*
   - cpe:2.3:a:mozilla:firefox:154.0.0:*:*:*:-:*:*:*
   - cpe:2.3:a:mozilla:firefox:154.0.1:*:*:*:-:*:*:*
@@ -526,14 +531,23 @@ cpes:
   - cpe:2.3:a:mozilla:firefox:157.0.0:*:*:*:-:*:*:*
   - cpe:2.3:a:mozilla:firefox:157.0.1:*:*:*:-:*:*:*
   - cpe:2.3:a:mozilla:firefox:1.5.8:*:*:*:*:*:*:*
+  - cpe:2.3:a:mozilla:firefox:158.0:*:*:*:-:*:*:*
+  - cpe:2.3:a:mozilla:firefox:158.0.1:*:*:*:-:*:*:*
+  - cpe:2.3:a:mozilla:firefox:159.0:*:*:*:-:*:*:*
+  - cpe:2.3:a:mozilla:firefox:159.0.1:*:*:*:-:*:*:*
   - cpe:2.3:a:mozilla:firefox:1.5:beta1:*:*:*:*:*:*
   - cpe:2.3:a:mozilla:firefox:1.5:beta2:*:*:*:*:*:*
   - cpe:2.3:a:mozilla:firefox:16.0:*:*:*:*:*:*:*
   - cpe:2.3:a:mozilla:firefox:16.0:*:*:*:*:-:*:*
+  - cpe:2.3:a:mozilla:firefox:160.0:*:*:*:-:*:*:*
+  - cpe:2.3:a:mozilla:firefox:160.0.1:*:*:*:-:*:*:*
   - cpe:2.3:a:mozilla:firefox:16.0.1:*:*:*:*:*:*:*
   - cpe:2.3:a:mozilla:firefox:16.0.2:*:*:*:*:*:*:*
   - cpe:2.3:a:mozilla:firefox:16.0:*:*:*:*:iphone_os:*:*
+  - cpe:2.3:a:mozilla:firefox:161.0:*:*:*:-:*:*:*
+  - cpe:2.3:a:mozilla:firefox:161.0.1:*:*:*:-:*:*:*
   - cpe:2.3:a:mozilla:firefox:16.1:*:*:*:*:iphone_os:*:*
+  - cpe:2.3:a:mozilla:firefox:162.0:*:*:*:-:*:*:*
   - cpe:2.3:a:mozilla:firefox:16.2:*:*:*:*:iphone_os:*:*
   - cpe:2.3:a:mozilla:firefox:17.0:*:*:*:*:*:*:*
   - cpe:2.3:a:mozilla:firefox:17.0:*:*:*:*:-:*:*
