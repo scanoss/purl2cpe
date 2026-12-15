@@ -230,3 +230,4 @@ cpes:
   - cpe:2.3:a:nginxui:nginx_ui:2.8.3:*:*:*:*:*:*:*
   - cpe:2.3:a:nginxui:nginx_ui:2.8.4:*:*:*:*:*:*:*
   - cpe:2.3:a:nginxui:nginx_ui:2.9.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:nginxui:nginx_ui:2.9.1:*:*:*:*:*:*:*

@@ -143,6 +143,7 @@ cpes:
   - cpe:2.3:a:mongodb:go_driver:2.0.0:beta2:*:*:*:mongodb:*:*
   - cpe:2.3:a:mongodb:go_driver:2.0.0:-:*:*:*:mongodb:*:*
   - cpe:2.3:a:mongodb:go_driver:2.0.1:*:*:*:*:mongodb:*:*
+  - cpe:2.3:a:mongodb:go_driver:2.10.0:*:*:*:*:mongodb:*:*
   - cpe:2.3:a:mongodb:go_driver:2.1.0:*:*:*:*:mongodb:*:*
   - cpe:2.3:a:mongodb:go_driver:2.2.0:*:*:*:*:mongodb:*:*
   - cpe:2.3:a:mongodb:go_driver:2.2.1:*:*:*:*:mongodb:*:*
@@ -167,3 +168,4 @@ cpes:
   - cpe:2.3:a:mongodb:go_driver:2.9.0:*:*:*:*:mongodb:*:*
   - cpe:2.3:a:mongodb:go_driver:2.9.1:*:*:*:*:mongodb:*:*
   - cpe:2.3:a:mongodb:go_driver:2.9.2:*:*:*:*:mongodb:*:*
+  - cpe:2.3:a:mongodb:go_driver:2.9.3:*:*:*:*:mongodb:*:*

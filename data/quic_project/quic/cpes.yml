@@ -78,5 +78,6 @@ cpes:
   - cpe:2.3:a:quic_project:quic:0.7.0:*:*:*:*:go:*:*
   - cpe:2.3:a:quic_project:quic:0.8.0:*:*:*:*:go:*:*
   - cpe:2.3:a:quic_project:quic:0.9.0:*:*:*:*:go:*:*
+  - cpe:2.3:a:quic_project:quic:1.0.0:*:*:*:*:*:x64:*
   - cpe:2.3:a:quic_project:quic:*:*:*:*:*:go:*:*
   - cpe:2.3:a:quic_project:quic:-:*:*:*:*:go:*:*

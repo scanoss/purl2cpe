@@ -141,6 +141,7 @@ cpes:
   - cpe:2.3:a:prestashop:prestashop_checkout:7.4.3.0:*:*:*:*:prestashop:*:*
   - cpe:2.3:a:prestashop:prestashop_checkout:7.4.3.1:*:*:*:*:prestashop:*:*
   - cpe:2.3:a:prestashop:prestashop_checkout:7.4.4.0:*:*:*:*:prestashop:*:*
+  - cpe:2.3:a:prestashop:prestashop_checkout:7.5.0.1:*:*:*:*:prestashop:*:*
   - cpe:2.3:a:prestashop:prestashop_checkout:7.5.0.2:*:*:*:*:prestashop:*:*
   - cpe:2.3:a:prestashop:prestashop_checkout:7.5.0.3:*:*:*:*:prestashop:*:*
   - cpe:2.3:a:prestashop:prestashop_checkout:7.5.0.4:*:*:*:*:prestashop:*:*

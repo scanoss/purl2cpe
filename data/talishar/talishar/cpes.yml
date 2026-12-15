@@ -1,2 +1,3 @@
 cpes:
   - cpe:2.3:a:talishar:talishar:*:*:*:*:*:*:*:*
+  - cpe:2.3:a:talishar:talishar:-:*:*:*:*:*:*:*

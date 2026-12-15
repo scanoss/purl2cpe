@@ -2664,6 +2664,8 @@ cpes:
   - cpe:2.3:a:electronjs:electron:44.0.0:beta3:*:*:*:node.js:*:*
   - cpe:2.3:a:electronjs:electron:44.0.0:beta4:*:*:*:node.js:*:*
   - cpe:2.3:a:electronjs:electron:44.0.0:beta5:*:*:*:node.js:*:*
+  - cpe:2.3:a:electronjs:electron:44.0.0:beta6:*:*:*:node.js:*:*
+  - cpe:2.3:a:electronjs:electron:44.0.0:-:*:*:*:node.js:*:*
   - cpe:2.3:a:electronjs:electron:44.1.0:*:*:*:*:node.js:*:*
   - cpe:2.3:a:electronjs:electron:44.1.1:*:*:*:*:node.js:*:*
   - cpe:2.3:a:electronjs:electron:44.2.0:*:*:*:*:node.js:*:*
@@ -2677,6 +2679,18 @@ cpes:
   - cpe:2.3:a:electronjs:electron:44.5.0:*:*:*:*:node.js:*:*
   - cpe:2.3:a:electronjs:electron:44.5.1:*:*:*:*:node.js:*:*
   - cpe:2.3:a:electronjs:electron:44.6.0:*:*:*:*:node.js:*:*
+  - cpe:2.3:a:electronjs:electron:45.0.0:alpha10:*:*:*:node.js:*:*
+  - cpe:2.3:a:electronjs:electron:45.0.0:alpha11:*:*:*:node.js:*:*
+  - cpe:2.3:a:electronjs:electron:45.0.0:alpha12:*:*:*:node.js:*:*
+  - cpe:2.3:a:electronjs:electron:45.0.0:alpha1:*:*:*:node.js:*:*
+  - cpe:2.3:a:electronjs:electron:45.0.0:alpha2:*:*:*:node.js:*:*
+  - cpe:2.3:a:electronjs:electron:45.0.0:alpha3:*:*:*:node.js:*:*
+  - cpe:2.3:a:electronjs:electron:45.0.0:alpha4:*:*:*:node.js:*:*
+  - cpe:2.3:a:electronjs:electron:45.0.0:alpha5:*:*:*:node.js:*:*
+  - cpe:2.3:a:electronjs:electron:45.0.0:alpha6:*:*:*:node.js:*:*
+  - cpe:2.3:a:electronjs:electron:45.0.0:alpha7:*:*:*:node.js:*:*
+  - cpe:2.3:a:electronjs:electron:45.0.0:alpha8:*:*:*:node.js:*:*
+  - cpe:2.3:a:electronjs:electron:45.0.0:alpha9:*:*:*:node.js:*:*
   - cpe:2.3:a:electronjs:electron:5.0.0:-:*:*:*:*:*:*
   - cpe:2.3:a:electronjs:electron:5.0.0:beta1:*:*:*:*:*:*
   - cpe:2.3:a:electronjs:electron:5.0.0:beta1:*:*:*:node.js:*:*
