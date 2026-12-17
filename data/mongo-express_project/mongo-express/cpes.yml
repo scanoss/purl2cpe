@@ -74,3 +74,5 @@ cpes:
   - cpe:2.3:a:mongo-express_project:mongo-express:1.0.0:alpha1:*:*:*:*:*:*
   - cpe:2.3:a:mongo-express_project:mongo-express:1.0.0:alpha3:*:*:*:*:*:*
   - cpe:2.3:a:mongo-express_project:mongo-express:1.0.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:mongo-express_project:mongo-express:1.0.2:-:*:*:*:node.js:*:*
+  - cpe:2.3:a:mongo-express_project:mongo-express:1.0.2:rc:*:*:*:node.js:*:*

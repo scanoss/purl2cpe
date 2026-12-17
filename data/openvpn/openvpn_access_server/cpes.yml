@@ -49,6 +49,7 @@ cpes:
   - cpe:2.3:a:openvpn:openvpn_access_server:2.5.0:*:*:*:*:*:*:*
   - cpe:2.3:a:openvpn:openvpn_access_server:2.5.2:*:*:*:*:*:*:*
   - cpe:2.3:a:openvpn:openvpn_access_server:2.6.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:openvpn:openvpn_access_server:2.7.2:*:*:*:*:*:*:*
   - cpe:2.3:a:openvpn:openvpn_access_server:2.7.3:*:*:*:*:*:*:*
   - cpe:2.3:a:openvpn:openvpn_access_server:2.7.4:*:*:*:*:*:*:*
   - cpe:2.3:a:openvpn:openvpn_access_server:2.7.5:*:*:*:*:*:*:*
