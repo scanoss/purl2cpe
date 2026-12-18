@@ -1,2 +1,15 @@
 cpes:
   - cpe:2.3:a:openxe:openxe:*:*:*:*:*:*:*:*
+  - cpe:2.3:a:openxe:openxe:1.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:openxe:openxe:1.0.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:openxe:openxe:1.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:openxe:openxe:1.10:*:*:*:*:*:*:*
+  - cpe:2.3:a:openxe:openxe:1.11:*:*:*:*:*:*:*
+  - cpe:2.3:a:openxe:openxe:1.12:*:*:*:*:*:*:*
+  - cpe:2.3:a:openxe:openxe:1.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:openxe:openxe:1.3:*:*:*:*:*:*:*
+  - cpe:2.3:a:openxe:openxe:1.3.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:openxe:openxe:1.5:*:*:*:*:*:*:*
+  - cpe:2.3:a:openxe:openxe:1.6:*:*:*:*:*:*:*
+  - cpe:2.3:a:openxe:openxe:1.7:*:*:*:*:*:*:*
+  - cpe:2.3:a:openxe:openxe:1.8:*:*:*:*:*:*:*

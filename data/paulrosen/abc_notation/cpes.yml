@@ -1,2 +1,4 @@
 cpes:
+  - cpe:2.3:a:paulrosen:abc_notation:6.1.3:*:*:*:*:wordpress:*:*
   - cpe:2.3:a:paulrosen:abc_notation:*:*:*:*:*:wordpress:*:*
+  - cpe:2.3:a:paulrosen:abc_notation:-:*:*:*:*:wordpress:*:*

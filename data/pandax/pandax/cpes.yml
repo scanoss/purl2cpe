@@ -1,2 +1,4 @@
 cpes:
   - cpe:2.3:a:pandax:pandax:*:*:*:*:*:*:*:*
+  - cpe:2.3:a:pandax:pandax:-:*:*:*:*:*:*:*
+  - cpe:2.3:a:pandax:pandax:2024-03-10:*:*:*:*:*:*:*
