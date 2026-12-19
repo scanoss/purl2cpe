@@ -276,8 +276,12 @@ cpes:
   - cpe:2.3:a:sqlite:sqlite:3.53.0:*:*:*:*:*:*:*
   - cpe:2.3:a:sqlite:sqlite:3.53.1:*:*:*:*:*:*:*
   - cpe:2.3:a:sqlite:sqlite:3.53.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:sqlite:sqlite:3.53.3:*:*:*:*:*:*:*
+  - cpe:2.3:a:sqlite:sqlite:3.53.4:*:*:*:*:*:*:*
+  - cpe:2.3:a:sqlite:sqlite:3.53.7:*:*:*:*:*:*:*
   - cpe:2.3:a:sqlite:sqlite:3.5.4:*:*:*:*:*:*:*
   - cpe:2.3:a:sqlite:sqlite:3.5.5:*:*:*:*:*:*:*
+  - cpe:2.3:a:sqlite:sqlite:3.55.0:*:*:*:*:*:*:*
   - cpe:2.3:a:sqlite:sqlite:3.5.6:*:*:*:*:*:*:*
   - cpe:2.3:a:sqlite:sqlite:3.5.7:*:*:*:*:*:*:*
   - cpe:2.3:a:sqlite:sqlite:3.5.8:*:*:*:*:*:*:*

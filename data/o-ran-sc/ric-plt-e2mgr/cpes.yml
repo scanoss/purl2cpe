@@ -41,3 +41,5 @@ cpes:
   - cpe:2.3:a:o-ran-sc:ric-plt-e2mgr:6.0.1:*:*:*:*:*:*:*
   - cpe:2.3:a:o-ran-sc:ric-plt-e2mgr:6.0.2:*:*:*:*:*:*:*
   - cpe:2.3:a:o-ran-sc:ric-plt-e2mgr:6.0.4:*:*:*:*:*:*:*
+  - cpe:2.3:a:o-ran-sc:ric-plt-e2mgr:6.0.6:*:*:*:*:*:*:*
+  - cpe:2.3:a:o-ran-sc:ric-plt-e2mgr:6.0.8:*:*:*:*:*:*:*

@@ -28,8 +28,39 @@ cpes:
   - cpe:2.3:a:adodb_project:adodb:5.19:*:*:*:*:*:*:*
   - cpe:2.3:a:adodb_project:adodb:5.20.0:*:*:*:*:*:*:*
   - cpe:2.3:a:adodb_project:adodb:5.20.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:adodb_project:adodb:5.20.10:*:*:*:*:*:*:*
+  - cpe:2.3:a:adodb_project:adodb:5.20.11:*:*:*:*:*:*:*
+  - cpe:2.3:a:adodb_project:adodb:5.20.12:*:*:*:*:*:*:*
+  - cpe:2.3:a:adodb_project:adodb:5.20.13:*:*:*:*:*:*:*
+  - cpe:2.3:a:adodb_project:adodb:5.20.14:*:*:*:*:*:*:*
+  - cpe:2.3:a:adodb_project:adodb:5.20.15:*:*:*:*:*:*:*
+  - cpe:2.3:a:adodb_project:adodb:5.20.16:*:*:*:*:*:*:*
+  - cpe:2.3:a:adodb_project:adodb:5.20.17:*:*:*:*:*:*:*
+  - cpe:2.3:a:adodb_project:adodb:5.20.18:*:*:*:*:*:*:*
+  - cpe:2.3:a:adodb_project:adodb:5.20.19:*:*:*:*:*:*:*
   - cpe:2.3:a:adodb_project:adodb:5.20.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:adodb_project:adodb:5.20.20:*:*:*:*:*:*:*
+  - cpe:2.3:a:adodb_project:adodb:5.20.21:*:*:*:*:*:*:*
   - cpe:2.3:a:adodb_project:adodb:5.20.3:*:*:*:*:*:*:*
   - cpe:2.3:a:adodb_project:adodb:5.20.4:*:*:*:*:*:*:*
   - cpe:2.3:a:adodb_project:adodb:5.20.5:*:*:*:*:*:*:*
   - cpe:2.3:a:adodb_project:adodb:5.20.6:*:*:*:*:*:*:*
+  - cpe:2.3:a:adodb_project:adodb:5.20.7:*:*:*:*:*:*:*
+  - cpe:2.3:a:adodb_project:adodb:5.20.8:*:*:*:*:*:*:*
+  - cpe:2.3:a:adodb_project:adodb:5.20.9:*:*:*:*:*:*:*
+  - cpe:2.3:a:adodb_project:adodb:5.21.0:-:*:*:*:*:*:*
+  - cpe:2.3:a:adodb_project:adodb:5.21.0:beta1:*:*:*:*:*:*
+  - cpe:2.3:a:adodb_project:adodb:5.21.0:rc1:*:*:*:*:*:*
+  - cpe:2.3:a:adodb_project:adodb:5.21.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:adodb_project:adodb:5.21.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:adodb_project:adodb:5.21.3:*:*:*:*:*:*:*
+  - cpe:2.3:a:adodb_project:adodb:5.21.4:*:*:*:*:*:*:*
+  - cpe:2.3:a:adodb_project:adodb:5.22.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:adodb_project:adodb:5.22.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:adodb_project:adodb:5.22.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:adodb_project:adodb:5.22.3:*:*:*:*:*:*:*
+  - cpe:2.3:a:adodb_project:adodb:5.22.4:*:*:*:*:*:*:*
+  - cpe:2.3:a:adodb_project:adodb:5.22.5:*:*:*:*:*:*:*
+  - cpe:2.3:a:adodb_project:adodb:5.22.6:*:*:*:*:*:*:*
+  - cpe:2.3:a:adodb_project:adodb:5.22.7:*:*:*:*:*:*:*
+  - cpe:2.3:a:adodb_project:adodb:5.22.8:*:*:*:*:*:*:*

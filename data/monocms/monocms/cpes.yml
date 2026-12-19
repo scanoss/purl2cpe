@@ -1,3 +1,5 @@
 cpes:
   - cpe:2.3:a:monocms:monocms:*:*:*:*:*:*:*:*
+  - cpe:2.3:a:monocms:monocms:-:*:*:*:*:*:*:*
   - cpe:2.3:a:monocms:monocms:1.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:monocms:monocms:2.0:*:*:*:*:*:*:*

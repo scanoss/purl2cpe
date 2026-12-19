@@ -87,3 +87,5 @@ cpes:
   - cpe:2.3:a:adminer:adminer:5.5.1:*:*:*:*:*:*:*
   - cpe:2.3:a:adminer:adminer:6.0.0:*:*:*:*:*:*:*
   - cpe:2.3:a:adminer:adminer:6.0.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:adminer:adminer:6.0.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:adminer:adminer:6.1.0:*:*:*:*:*:*:*

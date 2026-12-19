@@ -10,4 +10,5 @@ cpes:
   - cpe:2.3:a:openprinting:libcupsfilters:2.1.0:-:*:*:*:*:*:*
   - cpe:2.3:a:openprinting:libcupsfilters:2.1.0:beta1:*:*:*:*:*:*
   - cpe:2.3:a:openprinting:libcupsfilters:2.1.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:openprinting:libcupsfilters:2.1.2:*:*:*:*:*:*:*
   - cpe:2.3:a:openprinting:libcupsfilters:2.1:beta1:*:*:*:*:*:*

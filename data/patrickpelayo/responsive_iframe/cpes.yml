@@ -1,2 +1,3 @@
 cpes:
+  - cpe:2.3:a:patrickpelayo:responsive_iframe:1.2.0:*:*:*:*:wordpress:*:*
   - cpe:2.3:a:patrickpelayo:responsive_iframe:*:*:*:*:*:wordpress:*:*

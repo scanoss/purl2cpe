@@ -25,6 +25,7 @@ cpes:
   - cpe:2.3:a:webassembly:binaryen:119:*:*:*:*:*:*:*
   - cpe:2.3:a:webassembly:binaryen:12:*:*:*:*:*:*:*
   - cpe:2.3:a:webassembly:binaryen:120:*:*:*:*:*:*:*
+  - cpe:2.3:a:webassembly:binaryen:120b:*:*:*:*:*:*:*
   - cpe:2.3:a:webassembly:binaryen:121:*:*:*:*:*:*:*
   - cpe:2.3:a:webassembly:binaryen:122:*:*:*:*:*:*:*
   - cpe:2.3:a:webassembly:binaryen:123:*:*:*:*:*:*:*

@@ -13,7 +13,13 @@ cpes:
   - cpe:2.3:a:f5:nginx_plus:37.0.5.1:*:*:*:long-term_support:*:*:*
   - cpe:2.3:a:f5:nginx_plus:37.0.6.2:*:*:*:continuous_releases:*:*:*
   - cpe:2.3:a:f5:nginx_plus:37.0.6.2:*:*:*:long-term_support:*:*:*
+  - cpe:2.3:a:f5:nginx_plus:37.0.7.1:*:*:*:continuous_releases:*:*:*
+  - cpe:2.3:a:f5:nginx_plus:37.0.7.1:*:*:*:long-term_support:*:*:*
+  - cpe:2.3:a:f5:nginx_plus:37.0.8.1:*:*:*:continuous_releases:*:*:*
+  - cpe:2.3:a:f5:nginx_plus:37.0.8.1:*:*:*:long-term_support:*:*:*
   - cpe:2.3:a:f5:nginx_plus:37.1.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:f5:nginx_plus:37.1.0.1:*:*:*:continuous_releases:*:*:*
+  - cpe:2.3:a:f5:nginx_plus:37.3.0.1:*:*:*:continuous_releases:*:*:*
   - cpe:2.3:a:f5:nginx_plus:r1:*:*:*:*:*:*:*
   - cpe:2.3:a:f5:nginx_plus:r22:*:*:*:*:*:*:*
   - cpe:2.3:a:f5:nginx_plus:r22:*:*:*:continuous_releases:*:*:*

@@ -1,2 +1,3 @@
 cpes:
   - cpe:2.3:a:anolis:sysak:*:*:*:*:*:*:*:*
+  - cpe:2.3:a:anolis:sysak:2.0:*:*:*:*:*:*:*
