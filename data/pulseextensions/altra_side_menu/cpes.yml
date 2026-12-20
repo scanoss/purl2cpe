@@ -1,2 +1,3 @@
 cpes:
+  - cpe:2.3:a:pulseextensions:altra_side_menu:2.0:*:*:*:*:wordpress:*:*
   - cpe:2.3:a:pulseextensions:altra_side_menu:*:*:*:*:*:wordpress:*:*

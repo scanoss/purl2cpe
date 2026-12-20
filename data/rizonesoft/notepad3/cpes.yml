@@ -1,3 +1,16 @@
 cpes:
   - cpe:2.3:a:rizonesoft:notepad3:*:*:*:*:*:*:*:*
   - cpe:2.3:a:rizonesoft:notepad3:1.0.2.350:*:*:*:*:*:*:*
+  - cpe:2.3:a:rizonesoft:notepad3:4.18.512.992:*:*:*:*:*:*:*
+  - cpe:2.3:a:rizonesoft:notepad3:5.19.108.1602:*:*:*:*:*:*:*
+  - cpe:2.3:a:rizonesoft:notepad3:5.19.630.2381:*:*:*:*:*:*:*
+  - cpe:2.3:a:rizonesoft:notepad3:5.19.815.2595:*:*:*:*:*:*:*
+  - cpe:2.3:a:rizonesoft:notepad3:5.20.414.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:rizonesoft:notepad3:5.20.722.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:rizonesoft:notepad3:5.20.915.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:rizonesoft:notepad3:5.21.1129.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:rizonesoft:notepad3:5.21.227.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:rizonesoft:notepad3:5.21.905.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:rizonesoft:notepad3:6.23.203.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:rizonesoft:notepad3:6.24.1221.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:rizonesoft:notepad3:6.25.714.1:*:*:*:*:*:*:*
