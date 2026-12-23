@@ -1,2 +1,4 @@
 cpes:
+  - cpe:2.3:a:pixelgrade:open_hours:1.0.9:*:*:*:*:wordpress:*:*
   - cpe:2.3:a:pixelgrade:open_hours:*:*:*:*:*:wordpress:*:*
+  - cpe:2.3:a:pixelgrade:open_hours:-:*:*:*:*:wordpress:*:*
