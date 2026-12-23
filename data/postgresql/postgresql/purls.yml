@@ -1,6 +1,13 @@
 purls:
   - pkg:deb/debian/postgresql
+  - pkg:deb/debian/postgresql-15
+  - pkg:deb/debian/postgresql-17
+  - pkg:deb/debian/postgresql-18
+  - pkg:deb/debian/postgresql-19
   - pkg:deb/ubuntu/postgresql
+  - pkg:deb/ubuntu/postgresql-14
+  - pkg:deb/ubuntu/postgresql-16
+  - pkg:deb/ubuntu/postgresql-18
   - pkg:docker/postgres
   - pkg:github/postgres/postgres
   - pkg:gitlab/redhat/postgresql

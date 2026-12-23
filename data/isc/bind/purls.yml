@@ -1,3 +1,5 @@
 purls:
+  - pkg:deb/debian/bind9
+  - pkg:deb/ubuntu/bind9
   - pkg:github/isc-projects/bind9
   - pkg:gitlab/isc-projects/bind9

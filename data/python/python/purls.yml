@@ -1,5 +1,11 @@
 purls:
   - pkg:deb/debian/python
+  - pkg:deb/debian/python3.11
+  - pkg:deb/debian/python3.13
+  - pkg:deb/debian/python3.14
+  - pkg:deb/ubuntu/python3.10
+  - pkg:deb/ubuntu/python3.12
+  - pkg:deb/ubuntu/python3.14
   - pkg:github/python/cpython
   - pkg:python/python
   - pkg:rpm/opensuse/python

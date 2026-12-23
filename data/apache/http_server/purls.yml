@@ -1,5 +1,7 @@
 purls:
   - pkg:apache/httpd
+  - pkg:deb/debian/apache2
+  - pkg:deb/ubuntu/apache2
   - pkg:docker/apache/httpd
   - pkg:github/apache/httpd
   - pkg:rpm/fedora/httpd
