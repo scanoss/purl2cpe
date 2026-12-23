@@ -1,4 +1,6 @@
 purls:
   - pkg:deb/debian/sqlite
+  - pkg:deb/debian/sqlite3
   - pkg:deb/ubuntu/sqlite
+  - pkg:deb/ubuntu/sqlite3
   - pkg:github/sqlite/sqlite
