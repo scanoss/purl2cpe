@@ -13,9 +13,15 @@ cpes:
   - cpe:2.3:a:pixelfed:pixelfed:0.10.9:*:*:*:*:*:*:*
   - cpe:2.3:a:pixelfed:pixelfed:0.11.0:*:*:*:*:*:*:*
   - cpe:2.3:a:pixelfed:pixelfed:0.11.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:pixelfed:pixelfed:0.11.10:*:*:*:*:*:*:*
   - cpe:2.3:a:pixelfed:pixelfed:0.11.2:*:*:*:*:*:*:*
   - cpe:2.3:a:pixelfed:pixelfed:0.11.3:*:*:*:*:*:*:*
   - cpe:2.3:a:pixelfed:pixelfed:0.11.4:*:*:*:*:*:*:*
+  - cpe:2.3:a:pixelfed:pixelfed:0.11.5:*:*:*:*:*:*:*
+  - cpe:2.3:a:pixelfed:pixelfed:0.11.6:*:*:*:*:*:*:*
+  - cpe:2.3:a:pixelfed:pixelfed:0.11.7:*:*:*:*:*:*:*
+  - cpe:2.3:a:pixelfed:pixelfed:0.11.8:*:*:*:*:*:*:*
+  - cpe:2.3:a:pixelfed:pixelfed:0.11.9:*:*:*:*:*:*:*
   - cpe:2.3:a:pixelfed:pixelfed:0.1.9:*:*:*:*:*:*:*
   - cpe:2.3:a:pixelfed:pixelfed:0.5.9:*:*:*:*:*:*:*
   - cpe:2.3:a:pixelfed:pixelfed:0.6.0:*:*:*:*:*:*:*

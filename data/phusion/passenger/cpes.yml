@@ -455,4 +455,9 @@ cpes:
   - cpe:2.3:a:phusion:passenger:6.0.0:*:*:*:open_source:*:*:*
   - cpe:2.3:a:phusion:passenger:6.0.1:*:*:*:*:*:*:*
   - cpe:2.3:a:phusion:passenger:6.0.1:*:*:*:open_source:*:*:*
+  - cpe:2.3:a:phusion:passenger:6.0.21:*:*:*:*:*:*:*
+  - cpe:2.3:a:phusion:passenger:6.0.22:*:*:*:*:*:*:*
+  - cpe:2.3:a:phusion:passenger:6.0.23:*:*:*:*:*:*:*
+  - cpe:2.3:a:phusion:passenger:6.0.24:*:*:*:*:*:*:*
+  - cpe:2.3:a:phusion:passenger:6.0.25:*:*:*:*:*:*:*
   - cpe:2.3:a:phusion:passenger:6.0.2:*:*:*:open_source:*:*:*
