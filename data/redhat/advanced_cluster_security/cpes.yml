@@ -121,4 +121,5 @@ cpes:
   - cpe:2.3:a:redhat:advanced_cluster_security:4.9.7:*:*:*:*:kubernetes:*:*
   - cpe:2.3:a:redhat:advanced_cluster_security:4.9.8:*:*:*:*:kubernetes:*:*
   - cpe:2.3:a:redhat:advanced_cluster_security:4.9.9:*:*:*:*:kubernetes:*:*
+  - cpe:2.3:a:redhat:advanced_cluster_security:5:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:advanced_cluster_security:*:*:*:*:*:kubernetes:*:*
