@@ -3,3 +3,11 @@ cpes:
   - cpe:2.3:a:monocms:monocms:-:*:*:*:*:*:*:*
   - cpe:2.3:a:monocms:monocms:1.0:*:*:*:*:*:*:*
   - cpe:2.3:a:monocms:monocms:2.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:monocms:monocms:2.0:-:*:*:*:*:*:*
+  - cpe:2.3:a:monocms:monocms:2.1:-:*:*:*:*:*:*
+  - cpe:2.3:a:monocms:monocms:2.2:-:*:*:*:*:*:*
+  - cpe:2.3:a:monocms:monocms:2.3:-:*:*:*:*:*:*
+  - cpe:2.3:a:monocms:monocms:2.3:20240513:*:*:*:*:*:*
+  - cpe:2.3:a:monocms:monocms:2.3:20240517:*:*:*:*:*:*
+  - cpe:2.3:a:monocms:monocms:2.3:20240528:*:*:*:*:*:*
+  - cpe:2.3:a:monocms:monocms:3.0:-:*:*:*:*:*:*

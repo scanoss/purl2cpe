@@ -2,6 +2,7 @@ cpes:
   - cpe:2.3:a:servicenow:servicenow:*:*:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:australia:-:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:australia:patch_1:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_10:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:australia:patch_2:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:australia:patch_2_hotfix_1:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:australia:patch_2_hotfix_2:*:*:*:*:*:*
@@ -45,9 +46,23 @@ cpes:
   - cpe:2.3:a:servicenow:servicenow:australia:patch_5a_w42:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:australia:patch_5a_w44:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:australia:patch_5a_w45:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_5a_w46:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_5a_w47:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_5a_w48:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_5a_w49:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:australia:patch_5b_hotfix_1:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:australia:patch_5b_w44:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:australia:patch_5b_w45:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_5b_w46:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_5b_w47:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_5b_w48:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_5b_w49:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_5b_w50:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_5b_w51:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_5c_w48:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_5c_w49:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_5c_w50:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_5c_w51:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:australia:patch_5m:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:australia:patch_5m_w37:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:australia:patch_5m_w38:*:*:*:*:*:*
@@ -76,6 +91,12 @@ cpes:
   - cpe:2.3:a:servicenow:servicenow:australia:patch_6m_w42_hotfix_1:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:australia:patch_6m_w44:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:australia:patch_6m_w45:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_6m_w46:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_6m_w47:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_6m_w48:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_6m_w49:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_6m_w50:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_6m_w51:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:australia:patch_6_w38:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:australia:patch_6_w39:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:australia:patch_6_w40:*:*:*:*:*:*
@@ -83,6 +104,12 @@ cpes:
   - cpe:2.3:a:servicenow:servicenow:australia:patch_6_w42:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:australia:patch_6_w44:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:australia:patch_6_w45:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_6_w46:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_6_w47:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_6_w48:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_6_w49:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_6_w50:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_6_w51:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:australia:patch_7:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:australia:patch_7_hotfix_1:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:australia:patch_7_hotfix_2:*:*:*:*:*:*
@@ -90,18 +117,62 @@ cpes:
   - cpe:2.3:a:servicenow:servicenow:australia:patch_7m:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:australia:patch_7m_w44:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:australia:patch_7m_w45:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_7m_w46:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_7m_w47:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_7m_w48:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_7m_w49:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_7m_w50:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_7m_w51:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:australia:patch_7_w42:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:australia:patch_7_w44:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:australia:patch_7_w44_hotfix_1:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:australia:patch_7_w45:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_7_w46:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_7_w47:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_7_w48:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_7_w49:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_7_w50:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_7_w51:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:australia:patch_8:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:australia:patch_8m:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_8m_w48:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_8m_w49:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_8m_w50:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_8m_w51:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_8_w46:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_8_w47:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_8_w48:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_8_w48_hotfix_1:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_8_w49:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_8_w50:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_8_w51:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:australia:patch_9:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_9_hotfix_1:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_9m:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_9_w50:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:australia:patch_9_w51:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:brazil:-:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:brazil:patch_1:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:brazil:patch_1_hotfix_1:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:brazil:patch_2:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:brazil:patch_2_hotfix_1:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:brazil:patch_2m:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:brazil:patch_2m_w48:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:brazil:patch_2m_w49:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:brazil:patch_2m_w50:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:brazil:patch_2m_w51:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:brazil:patch_2_w46:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:brazil:patch_2_w47:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:brazil:patch_2_w48:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:brazil:patch_2_w49:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:brazil:patch_2_w50:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:brazil:patch_2_w51:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:brazil:patch_3:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:brazil:patch_3_hotfix_1:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:brazil:patch_3m:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:brazil:patch_3_w50:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:brazil:patch_3_w51:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:brazil:patch_4:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:jakarta:p1:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:jakarta:p2:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:jakarta:p3:*:*:*:*:*:*
@@ -458,6 +529,18 @@ cpes:
   - cpe:2.3:a:servicenow:servicenow:yokohama:patch_13_hotfix_4a:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:yokohama:patch_13_hotfix_5:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:yokohama:patch_13_hotfix_5a:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:yokohama:patch_13_hotfix_5a_w32:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:yokohama:patch_13_hotfix_5a_w33:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:yokohama:patch_13_hotfix_5a_w34:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:yokohama:patch_13_hotfix_5a_w35:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:yokohama:patch_13_hotfix_5a_w37:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:yokohama:patch_13_hotfix_5a_w38:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:yokohama:patch_13_hotfix_5a_w39:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:yokohama:patch_13_hotfix_5a_w40:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:yokohama:patch_13_hotfix_5a_w45:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:yokohama:patch_13_hotfix_5a_w47:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:yokohama:patch_13_hotfix_5a_w50:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:yokohama:patch_13_hotfix_5a_w51:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:yokohama:patch_13_hotfix_5_w32:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:yokohama:patch_13_hotfix_5_w33:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:yokohama:patch_13_hotfix_5_w34:*:*:*:*:*:*
@@ -559,7 +642,17 @@ cpes:
   - cpe:2.3:a:servicenow:servicenow:zurich:patch_12a:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:zurich:patch_12a_w44:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:zurich:patch_12a_w45:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:zurich:patch_12a_w46:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:zurich:patch_12a_w47:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:zurich:patch_12a_w48:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:zurich:patch_12a_w49:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:zurich:patch_12a_w50:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:zurich:patch_12a_w51:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:zurich:patch_12b:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:zurich:patch_12b_w48:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:zurich:patch_12b_w49:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:zurich:patch_12b_w50:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:zurich:patch_12b_w51:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:zurich:patch_12_hotfix_1:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:zurich:patch_12m:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:zurich:patch_12m_w37:*:*:*:*:*:*
@@ -571,6 +664,12 @@ cpes:
   - cpe:2.3:a:servicenow:servicenow:zurich:patch_12m_w43:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:zurich:patch_12m_w44:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:zurich:patch_12m_w45:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:zurich:patch_12m_w46:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:zurich:patch_12m_w47:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:zurich:patch_12m_w48:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:zurich:patch_12m_w49:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:zurich:patch_12m_w50:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:zurich:patch_12m_w51:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:zurich:patch_12_w33:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:zurich:patch_12_w33_hotfix_1:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:zurich:patch_12_w34:*:*:*:*:*:*
@@ -588,10 +687,22 @@ cpes:
   - cpe:2.3:a:servicenow:servicenow:zurich:patch_12_w43:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:zurich:patch_12_w44:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:zurich:patch_12_w45:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:zurich:patch_12_w46:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:zurich:patch_12_w47:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:zurich:patch_12_w48:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:zurich:patch_12_w49:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:zurich:patch_13:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:zurich:patch_13_w42:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:zurich:patch_13_w44:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:zurich:patch_13_w45:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:zurich:patch_13_w46:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:zurich:patch_13_w47:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:zurich:patch_13_w48:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:zurich:patch_13_w48_hotfix_1:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:zurich:patch_13_w49:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:zurich:patch_13_w50:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:zurich:patch_13_w51:*:*:*:*:*:*
+  - cpe:2.3:a:servicenow:servicenow:zurich:patch_14:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:zurich:patch_1_hotfix_1:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:zurich:patch_1_hotfix_1a:*:*:*:*:*:*
   - cpe:2.3:a:servicenow:servicenow:zurich:patch_1_hotfix_1b:*:*:*:*:*:*

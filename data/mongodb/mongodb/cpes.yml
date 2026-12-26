@@ -293,6 +293,8 @@ cpes:
   - cpe:2.3:a:mongodb:mongodb:4.4.3:*:*:*:*:*:*:*
   - cpe:2.3:a:mongodb:mongodb:4.4.30:*:*:*:-:-:*:*
   - cpe:2.3:a:mongodb:mongodb:4.4.31:*:*:*:-:-:*:*
+  - cpe:2.3:a:mongodb:mongodb:4.4.32:*:*:*:-:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:4.4.32:*:*:*:enterprise:*:*:*
   - cpe:2.3:a:mongodb:mongodb:4.4.4:*:*:*:*:*:*:*
   - cpe:2.3:a:mongodb:mongodb:4.4.5:rc0:*:*:*:*:*:*
   - cpe:2.3:a:mongodb:mongodb:4.4.6:rc0:*:*:*:*:*:*
@@ -360,6 +362,8 @@ cpes:
   - cpe:2.3:a:mongodb:mongodb:5.0.32:*:*:*:-:-:*:*
   - cpe:2.3:a:mongodb:mongodb:5.0.33:*:*:*:-:-:*:*
   - cpe:2.3:a:mongodb:mongodb:5.0.34:*:*:*:-:-:*:*
+  - cpe:2.3:a:mongodb:mongodb:5.0.35:*:*:*:-:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:5.0.35:*:*:*:enterprise:*:*:*
   - cpe:2.3:a:mongodb:mongodb:5.0.3:rc0:*:*:*:*:*:*
   - cpe:2.3:a:mongodb:mongodb:5.0.3:rc1:*:*:*:*:*:*
   - cpe:2.3:a:mongodb:mongodb:5.0.3:rc2:*:*:*:*:*:*
@@ -468,6 +472,8 @@ cpes:
   - cpe:2.3:a:mongodb:mongodb:6.0.2:*:*:*:enterprise:*:*:*
   - cpe:2.3:a:mongodb:mongodb:6.0.3:*:*:*:*:*:*:*
   - cpe:2.3:a:mongodb:mongodb:6.0.3:*:*:*:-:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:6.0.30:*:*:*:-:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:6.0.30:*:*:*:enterprise:*:*:*
   - cpe:2.3:a:mongodb:mongodb:6.0.3:*:*:*:enterprise:*:*:*
   - cpe:2.3:a:mongodb:mongodb:6.0.4:*:*:*:*:*:*:*
   - cpe:2.3:a:mongodb:mongodb:6.0.4:*:*:*:-:*:*:*
@@ -617,9 +623,17 @@ cpes:
   - cpe:2.3:a:mongodb:mongodb:7.0.41:*:*:*:-:-:*:*
   - cpe:2.3:a:mongodb:mongodb:7.0.41:*:*:*:enterprise:*:*:*
   - cpe:2.3:a:mongodb:mongodb:7.0.43:*:*:*:-:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:7.0.45:*:*:*:-:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:7.0.45:*:*:*:enterprise:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:7.0.48:*:*:*:-:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:7.0.48:*:*:*:enterprise:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:7.0.49:*:*:*:-:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:7.0.49:*:*:*:enterprise:*:*:*
   - cpe:2.3:a:mongodb:mongodb:7.0.4:*:*:*:enterprise:*:*:*
   - cpe:2.3:a:mongodb:mongodb:7.0.5:*:*:*:*:*:*:*
   - cpe:2.3:a:mongodb:mongodb:7.0.5:*:*:*:-:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:7.0.50:*:*:*:-:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:7.0.50:*:*:*:enterprise:*:*:*
   - cpe:2.3:a:mongodb:mongodb:7.0.5:*:*:*:enterprise:*:*:*
   - cpe:2.3:a:mongodb:mongodb:7.0.6:*:*:*:*:*:*:*
   - cpe:2.3:a:mongodb:mongodb:7.0.6:*:*:*:-:*:*:*
@@ -749,8 +763,19 @@ cpes:
   - cpe:2.3:a:mongodb:mongodb:8.0.30:*:*:*:-:-:*:*
   - cpe:2.3:a:mongodb:mongodb:8.0.30:*:*:*:enterprise:*:*:*
   - cpe:2.3:a:mongodb:mongodb:8.0.32:*:*:*:-:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:8.0.32:*:*:*:enterprise:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:8.0.34:*:*:*:-:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:8.0.34:*:*:*:enterprise:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:8.0.37:*:*:*:-:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:8.0.37:*:*:*:enterprise:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:8.0.38:*:*:*:-:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:8.0.38:*:*:*:enterprise:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:8.0.39:*:*:*:-:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:8.0.39:*:*:*:enterprise:*:*:*
   - cpe:2.3:a:mongodb:mongodb:8.0.3:*:*:*:enterprise:*:*:*
   - cpe:2.3:a:mongodb:mongodb:8.0.4:-:*:*:-:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:8.0.40:*:*:*:-:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:8.0.40:*:*:*:enterprise:*:*:*
   - cpe:2.3:a:mongodb:mongodb:8.0.4:*:*:*:enterprise:*:*:*
   - cpe:2.3:a:mongodb:mongodb:8.0.4:rc0:*:*:-:*:*:*
   - cpe:2.3:a:mongodb:mongodb:8.0.5:-:*:*:-:*:*:*
@@ -837,6 +862,15 @@ cpes:
   - cpe:2.3:a:mongodb:mongodb:8.3.0:rc3:*:*:-:-:*:*
   - cpe:2.3:a:mongodb:mongodb:8.3.1:*:*:*:-:-:*:*
   - cpe:2.3:a:mongodb:mongodb:8.3.11:*:*:*:-:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:8.3.11:*:*:*:enterprise:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:8.3.13:*:*:*:-:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:8.3.13:*:*:*:enterprise:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:8.3.16:*:*:*:-:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:8.3.16:*:*:*:enterprise:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:8.3.17:*:*:*:-:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:8.3.17:*:*:*:enterprise:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:8.3.18:*:*:*:-:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:8.3.18:*:*:*:enterprise:*:*:*
   - cpe:2.3:a:mongodb:mongodb:8.3.1:*:*:*:enterprise:*:*:*
   - cpe:2.3:a:mongodb:mongodb:8.3.2:*:*:*:-:-:*:*
   - cpe:2.3:a:mongodb:mongodb:8.3.2:*:*:*:enterprise:*:*:*
@@ -850,8 +884,20 @@ cpes:
   - cpe:2.3:a:mongodb:mongodb:8.3.8:*:*:*:enterprise:*:*:*
   - cpe:2.3:a:mongodb:mongodb:8.3.9:*:*:*:-:-:*:*
   - cpe:2.3:a:mongodb:mongodb:8.3.9:*:*:*:enterprise:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:9.0.0:-:*:*:-:*:*:*
   - cpe:2.3:a:mongodb:mongodb:9.0.0:alpha0:*:*:-:-:*:*
   - cpe:2.3:a:mongodb:mongodb:9.0.0:alpha1:*:*:-:-:*:*
+  - cpe:2.3:a:mongodb:mongodb:9.0.0:*:*:*:enterprise:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:9.0.2:*:*:*:-:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:9.0.2:*:*:*:enterprise:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:9.0.4:*:*:*:-:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:9.0.4:*:*:*:enterprise:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:9.0.7:*:*:*:-:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:9.0.7:*:*:*:enterprise:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:9.0.8:*:*:*:-:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:9.0.8:*:*:*:enterprise:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:9.0.9:*:*:*:-:*:*:*
+  - cpe:2.3:a:mongodb:mongodb:9.0.9:*:*:*:enterprise:*:*:*
   - cpe:2.3:a:mongodb:mongodb:9.1.0:alpha0:*:*:-:-:*:*
   - cpe:2.3:a:mongodb:mongodb:*:*:*:*:enterprise:*:*:*
   - cpe:2.3:a:mongodb:mongodb:*:*:*:*:*:visual_studio_code:*:*

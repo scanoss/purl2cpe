@@ -69,8 +69,13 @@ cpes:
   - cpe:2.3:a:ijl:orjson:3.11.2:*:*:*:*:python:*:*
   - cpe:2.3:a:ijl:orjson:3.11.3:*:*:*:*:python:*:*
   - cpe:2.3:a:ijl:orjson:3.11.4:*:*:*:*:python:*:*
+  - cpe:2.3:a:ijl:orjson:3.11.5:*:*:*:*:python:*:*
+  - cpe:2.3:a:ijl:orjson:3.11.6:*:*:*:*:python:*:*
+  - cpe:2.3:a:ijl:orjson:3.11.7:*:*:*:*:python:*:*
   - cpe:2.3:a:ijl:orjson:3.1.1:*:*:*:*:python:*:*
+  - cpe:2.3:a:ijl:orjson:3.12.0:*:*:*:*:*:*:*
   - cpe:2.3:a:ijl:orjson:3.1.2:*:*:*:*:python:*:*
+  - cpe:2.3:a:ijl:orjson:3.13.0:*:*:*:*:*:*:*
   - cpe:2.3:a:ijl:orjson:3.2.0:*:*:*:*:python:*:*
   - cpe:2.3:a:ijl:orjson:3.2.1:*:*:*:*:python:*:*
   - cpe:2.3:a:ijl:orjson:3.2.2:*:*:*:*:python:*:*
