@@ -133,3 +133,5 @@ cpes:
   - cpe:2.3:a:apache:apache-airflow-providers-fab:3.8.1:-:*:*:*:*:*:*
   - cpe:2.3:a:apache:apache-airflow-providers-fab:3.8.1:rc1:*:*:*:*:*:*
   - cpe:2.3:a:apache:apache-airflow-providers-fab:3.8.1:rc2:*:*:*:*:*:*
+  - cpe:2.3:a:apache:apache-airflow-providers-fab:3.9.0:-:*:*:*:*:*:*
+  - cpe:2.3:a:apache:apache-airflow-providers-fab:3.9.0:rc1:*:*:*:*:*:*
