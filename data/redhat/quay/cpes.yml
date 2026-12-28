@@ -58,6 +58,7 @@ cpes:
   - cpe:2.3:a:redhat:quay:3.0.4:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.0.5:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.1.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:redhat:quay:3.10:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.10.0:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.10.1:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.10.10:*:*:*:*:*:*:*
@@ -103,6 +104,7 @@ cpes:
   - cpe:2.3:a:redhat:quay:3.11.8:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.11.9:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.1.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:redhat:quay:3.12:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.12.0:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.12.1:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.12.10:*:*:*:*:*:*:*
@@ -137,6 +139,7 @@ cpes:
   - cpe:2.3:a:redhat:quay:3.13.7:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.13.8:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.13.9:*:*:*:*:*:*:*
+  - cpe:2.3:a:redhat:quay:3.14:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.14.0:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.14.1:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.14.10:*:*:*:*:*:*:*
@@ -146,6 +149,7 @@ cpes:
   - cpe:2.3:a:redhat:quay:3.14.6:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.14.7:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.14.8:*:*:*:*:*:*:*
+  - cpe:2.3:a:redhat:quay:3.15:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.15.0:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.15.1:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.15.2:*:*:*:*:*:*:*
@@ -155,6 +159,7 @@ cpes:
   - cpe:2.3:a:redhat:quay:3.15.7:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.15.8:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.15.9:*:*:*:*:*:*:*
+  - cpe:2.3:a:redhat:quay:3.16:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.16.0:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.16.1:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.16.2:*:*:*:*:*:*:*
@@ -163,6 +168,7 @@ cpes:
   - cpe:2.3:a:redhat:quay:3.16.5:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.16.6:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.16.7:*:*:*:*:*:*:*
+  - cpe:2.3:a:redhat:quay:3.17:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.17.0:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.17.1:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.17.2:*:*:*:*:*:*:*
@@ -171,10 +177,13 @@ cpes:
   - cpe:2.3:a:redhat:quay:3.17.5:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.17.6:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.17.7:*:*:*:*:*:*:*
+  - cpe:2.3:a:redhat:quay:3.17.9:*:*:*:*:*:*:*
+  - cpe:2.3:a:redhat:quay:3.18:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.18.0:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.18.1:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.18.2:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.18.3:*:*:*:*:*:*:*
+  - cpe:2.3:a:redhat:quay:3.18.5:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.2.0:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.2.1:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.2.2:*:*:*:*:*:*:*
@@ -238,6 +247,7 @@ cpes:
   - cpe:2.3:a:redhat:quay:3.8.7:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.8.8:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.8.9:*:*:*:*:*:*:*
+  - cpe:2.3:a:redhat:quay:3.9:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.9.0:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.9.1:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.9.10:*:*:*:*:*:*:*
@@ -267,3 +277,5 @@ cpes:
   - cpe:2.3:a:redhat:quay:3.9.8:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:3.9.9:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:quay:5:*:*:*:*:*:*:*
+  - cpe:2.3:a:redhat:quay:5.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:redhat:quay:5.0.1:*:*:*:*:*:*:*

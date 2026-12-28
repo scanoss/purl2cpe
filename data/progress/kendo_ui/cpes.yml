@@ -105,4 +105,5 @@ cpes:
   - cpe:2.3:a:progress:kendo_ui:2026.1.325:*:*:*:*:*:*:*
   - cpe:2.3:a:progress:kendo_ui:2026.1.415:*:*:*:*:*:*:*
   - cpe:2.3:a:progress:kendo_ui:2026.2.520:*:*:*:*:*:*:*
+  - cpe:2.3:a:progress:kendo_ui:2026.3.1015:*:*:*:*:*:*:*
   - cpe:2.3:a:progress:kendo_ui:2026.3.811:*:*:*:*:*:*:*
