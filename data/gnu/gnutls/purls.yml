@@ -1,4 +1,6 @@
 purls:
+  - pkg:deb/debian/gnutls28
+  - pkg:deb/ubuntu/gnutls28
   - pkg:github/gnutls/gnutls
   - pkg:gitlab/gnutls/gnutls
   - pkg:gnu/gnutls

@@ -1,5 +1,7 @@
 purls:
+  - pkg:deb/debian/mariadb
   - pkg:deb/debian/mariadb-server
+  - pkg:deb/ubuntu/mariadb
   - pkg:deb/ubuntu/mariadb-server
   - pkg:docker/mariadb/mariadb-docker
   - pkg:docker/mariadb/server

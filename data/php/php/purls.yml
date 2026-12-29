@@ -1,2 +1,7 @@
 purls:
+  - pkg:deb/debian/php8.2
+  - pkg:deb/debian/php8.4
+  - pkg:deb/ubuntu/php8.1
+  - pkg:deb/ubuntu/php8.3
+  - pkg:deb/ubuntu/php8.5
   - pkg:github/php/php-src

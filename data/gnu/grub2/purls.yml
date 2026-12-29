@@ -1,6 +1,8 @@
 purls:
   - pkg:deb/debian/grub2
   - pkg:deb/ubuntu/grub2
+  - pkg:deb/ubuntu/grub2-signed
+  - pkg:deb/ubuntu/grub2-unsigned
   - pkg:github/3mdeb/grub2
   - pkg:github/fanjinfei/grub2
   - pkg:github/flihp/grub2

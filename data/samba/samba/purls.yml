@@ -1,4 +1,6 @@
 purls:
+  - pkg:deb/debian/samba
+  - pkg:deb/ubuntu/samba
   - pkg:github/samba-team/samba
   - pkg:gitlab/samba-team/samba
   - pkg:samba/samba
