@@ -689,17 +689,28 @@ cpes:
   - cpe:2.3:a:haproxy:haproxy:3.3:dev8:*:*:*:*:*:*
   - cpe:2.3:a:haproxy:haproxy:3.3:dev9:*:*:*:*:*:*
   - cpe:2.3:a:haproxy:haproxy:3.4.0:-:*:*:*:*:*:*
+  - cpe:2.3:a:haproxy:haproxy:3.4.0:dev0:*:*:*:*:*:*
+  - cpe:2.3:a:haproxy:haproxy:3.4.0:dev1:*:*:*:*:*:*
+  - cpe:2.3:a:haproxy:haproxy:3.4.0:dev2:*:*:*:*:*:*
+  - cpe:2.3:a:haproxy:haproxy:3.4.0:dev3:*:*:*:*:*:*
+  - cpe:2.3:a:haproxy:haproxy:3.4.0:dev4:*:*:*:*:*:*
+  - cpe:2.3:a:haproxy:haproxy:3.4.0:dev5:*:*:*:*:*:*
+  - cpe:2.3:a:haproxy:haproxy:3.4.0:dev6:*:*:*:*:*:*
   - cpe:2.3:a:haproxy:haproxy:3.4.1:*:*:*:*:*:*:*
   - cpe:2.3:a:haproxy:haproxy:3.4.2:*:*:*:*:*:*:*
   - cpe:2.3:a:haproxy:haproxy:3.4.3:*:*:*:*:*:*:*
   - cpe:2.3:a:haproxy:haproxy:3.4.4:*:*:*:*:*:*:*
   - cpe:2.3:a:haproxy:haproxy:3.4.5:*:*:*:*:*:*:*
+  - cpe:2.3:a:haproxy:haproxy:3.4.6:*:*:*:*:*:*:*
   - cpe:2.3:a:haproxy:haproxy:3.4:dev0:*:*:*:*:*:*
   - cpe:2.3:a:haproxy:haproxy:3.4:dev1:*:*:*:*:*:*
   - cpe:2.3:a:haproxy:haproxy:3.4:dev2:*:*:*:*:*:*
   - cpe:2.3:a:haproxy:haproxy:3.4:dev3:*:*:*:*:*:*
   - cpe:2.3:a:haproxy:haproxy:3.4:dev4:*:*:*:*:*:*
   - cpe:2.3:a:haproxy:haproxy:3.4:dev5:*:*:*:*:*:*
+  - cpe:2.3:a:haproxy:haproxy:3.4:dev6:*:*:*:*:*:*
+  - cpe:2.3:a:haproxy:haproxy:3.6:dev0:*:*:*:*:*:*
+  - cpe:2.3:a:haproxy:haproxy:3.6:dev1:*:*:*:*:*:*
   - cpe:2.3:a:haproxy:haproxy:hapee-2.4r1:*:*:*:enterprise:*:*:*
   - cpe:2.3:a:haproxy:haproxy:hapee-2.6r1:*:*:*:enterprise:*:*:*
   - cpe:2.3:a:haproxy:haproxy:hapee-2.8r1:*:*:*:enterprise:*:*:*

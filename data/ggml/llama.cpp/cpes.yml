@@ -7396,6 +7396,7 @@ cpes:
   - cpe:2.3:a:ggml:llama.cpp:b9020:*:*:*:*:*:*:*
   - cpe:2.3:a:ggml:llama.cpp:b9022:*:*:*:*:*:*:*
   - cpe:2.3:a:ggml:llama.cpp:b9023:*:*:*:*:*:*:*
+  - cpe:2.3:a:ggml:llama.cpp:b9024:*:*:*:*:*:*:*
   - cpe:2.3:a:ggml:llama.cpp:b9025:*:*:*:*:*:*:*
   - cpe:2.3:a:ggml:llama.cpp:b9026:*:*:*:*:*:*:*
   - cpe:2.3:a:ggml:llama.cpp:b9028:*:*:*:*:*:*:*
