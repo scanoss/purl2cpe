@@ -241,19 +241,164 @@ cpes:
   - cpe:2.3:a:laravel:framework:12.23.1:*:*:*:*:*:*:*
   - cpe:2.3:a:laravel:framework:12.24.0:*:*:*:*:*:*:*
   - cpe:2.3:a:laravel:framework:12.25.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.26.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.26.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.26.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.26.3:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.26.4:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.27.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.27.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.28.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.28.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.29.0:*:*:*:*:*:*:*
   - cpe:2.3:a:laravel:framework:12.3.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.30.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.30.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.31.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.31.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.32.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.32.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.32.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.32.3:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.32.4:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.32.5:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.33.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.34.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.35.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.35.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.36.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.36.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.37.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.38.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.38.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.39.0:*:*:*:*:*:*:*
   - cpe:2.3:a:laravel:framework:12.4.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.40.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.40.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.40.2:*:*:*:*:*:*:*
   - cpe:2.3:a:laravel:framework:12.4.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.41.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.41.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.42.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.43.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.43.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.44.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.45.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.45.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.45.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.46.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.47.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.48.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.48.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.49.0:*:*:*:*:*:*:*
   - cpe:2.3:a:laravel:framework:12.5.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.50.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.51.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.52.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.53.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.54.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.54.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.55.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.55.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.56.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.57.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.58.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.59.0:*:*:*:*:*:*:*
   - cpe:2.3:a:laravel:framework:12.6.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.60.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.60.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.60.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.61.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.61.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.62.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.63.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.64.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.65.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.66.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.67.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.68.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.69.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.69.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.69.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.69.3:*:*:*:*:*:*:*
   - cpe:2.3:a:laravel:framework:12.7.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.70.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.70.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.70.2:*:*:*:*:*:*:*
   - cpe:2.3:a:laravel:framework:12.7.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.71.0:*:*:*:*:*:*:*
   - cpe:2.3:a:laravel:framework:12.7.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.72.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.73.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.74.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.75.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.76.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.77.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:12.78.0:*:*:*:*:*:*:*
   - cpe:2.3:a:laravel:framework:12.8.0:*:*:*:*:*:*:*
   - cpe:2.3:a:laravel:framework:12.8.1:*:*:*:*:*:*:*
   - cpe:2.3:a:laravel:framework:12.9.0:*:*:*:*:*:*:*
   - cpe:2.3:a:laravel:framework:12.9.1:*:*:*:*:*:*:*
   - cpe:2.3:a:laravel:framework:12.9.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.0.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.1.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.10.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.1.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.11.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.11.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.11.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.12.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.13.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.14.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.15.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.16.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.16.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.17.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.18.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.18.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.19.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.2.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.20.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.21.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.21.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.22.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.23.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.24.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.25.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.26.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.26.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.27.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.28.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.29.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.3.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.30.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.30.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.31.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.32.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.33.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.34.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.35.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.36.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.37.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.38.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.39.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.4.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.40.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.41.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.42.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.43.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.44.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.44.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.45.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.46.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.47.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.48.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.49.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.5.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.6.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.7.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.8.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:laravel:framework:13.9.0:*:*:*:*:*:*:*
   - cpe:2.3:a:laravel:framework:4.0.0:-:*:*:*:*:*:*
   - cpe:2.3:a:laravel:framework:4.0.0:beta2:*:*:*:*:*:*
   - cpe:2.3:a:laravel:framework:4.0.0:beta3:*:*:*:*:*:*

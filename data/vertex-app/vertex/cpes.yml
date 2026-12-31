@@ -19,3 +19,4 @@ cpes:
   - cpe:2.3:a:vertex-app:vertex:0.0.7.0:*:*:*:*:*:*:*
   - cpe:2.3:a:vertex-app:vertex:0.0.8.0:*:*:*:*:*:*:*
   - cpe:2.3:a:vertex-app:vertex:0.0.9.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:vertex-app:vertex:2024-07-17:*:*:*:*:*:*:*
