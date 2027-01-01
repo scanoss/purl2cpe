@@ -1,2 +1,4 @@
 cpes:
   - cpe:2.3:a:greatdevelopers:certificate:*:*:*:*:*:*:*:*
+  - cpe:2.3:a:greatdevelopers:certificate:-:*:*:*:*:*:*:*
+  - cpe:2.3:a:greatdevelopers:certificate:2017-10-16:*:*:*:*:*:*:*

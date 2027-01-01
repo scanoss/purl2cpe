@@ -87,3 +87,22 @@ cpes:
   - cpe:2.3:a:apache:couchdb:3.3.2:post1:*:*:*:*:*:*
   - cpe:2.3:a:apache:couchdb:3.3.2:post2:*:*:*:*:*:*
   - cpe:2.3:a:apache:couchdb:3.3.2:rc1:*:*:*:*:*:*
+  - cpe:2.3:a:apache:couchdb:3.3.3:-:*:*:*:*:*:*
+  - cpe:2.3:a:apache:couchdb:3.3.3:post1:*:*:*:*:*:*
+  - cpe:2.3:a:apache:couchdb:3.3.3:post2:*:*:*:*:*:*
+  - cpe:2.3:a:apache:couchdb:3.3.3:post3:*:*:*:*:*:*
+  - cpe:2.3:a:apache:couchdb:3.3.3:rc1:*:*:*:*:*:*
+  - cpe:2.3:a:apache:couchdb:3.4.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:apache:couchdb:3.4.0:rc1:*:*:*:*:*:*
+  - cpe:2.3:a:apache:couchdb:3.4.0:rc2:*:*:*:*:*:*
+  - cpe:2.3:a:apache:couchdb:3.4.0:rc3:*:*:*:*:*:*
+  - cpe:2.3:a:apache:couchdb:3.4.0:rc4:*:*:*:*:*:*
+  - cpe:2.3:a:apache:couchdb:3.4.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:apache:couchdb:3.4.1:rc1:*:*:*:*:*:*
+  - cpe:2.3:a:apache:couchdb:3.4.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:apache:couchdb:3.4.2:rc1:*:*:*:*:*:*
+  - cpe:2.3:a:apache:couchdb:3.4.3:-:*:*:*:*:*:*
+  - cpe:2.3:a:apache:couchdb:3.4.3:post1:*:*:*:*:*:*
+  - cpe:2.3:a:apache:couchdb:3.4.3:rc1:*:*:*:*:*:*
+  - cpe:2.3:a:apache:couchdb:3.5.0:-:*:*:*:*:*:*
+  - cpe:2.3:a:apache:couchdb:3.5.0:rc1:*:*:*:*:*:*
