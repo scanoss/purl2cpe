@@ -45,7 +45,10 @@ cpes:
   - cpe:2.3:a:certifi:certifi:2023.11.17:*:*:*:*:python:*:*
   - cpe:2.3:a:certifi:certifi:2023.5.7:*:*:*:*:python:*:*
   - cpe:2.3:a:certifi:certifi:2023.7.22:*:*:*:*:python:*:*
+  - cpe:2.3:a:certifi:certifi:2024.12.14:*:*:*:*:python:*:*
   - cpe:2.3:a:certifi:certifi:2024.1.31:*:*:*:*:python:*:*
   - cpe:2.3:a:certifi:certifi:2024.2.2:*:*:*:*:python:*:*
   - cpe:2.3:a:certifi:certifi:2024.6.2:*:*:*:*:python:*:*
+  - cpe:2.3:a:certifi:certifi:2024.7.4:*:*:*:*:python:*:*
+  - cpe:2.3:a:certifi:certifi:2024.8.30:*:*:*:*:python:*:*
   - cpe:2.3:a:certifi:certifi:*:*:*:*:*:python:*:*

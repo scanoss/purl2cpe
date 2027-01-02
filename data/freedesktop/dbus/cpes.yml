@@ -96,6 +96,7 @@ cpes:
   - cpe:2.3:a:freedesktop:dbus:1.12.22:*:*:*:*:*:*:*
   - cpe:2.3:a:freedesktop:dbus:1.12.24:*:*:*:*:*:*:*
   - cpe:2.3:a:freedesktop:dbus:1.12.26:*:*:*:*:*:*:*
+  - cpe:2.3:a:freedesktop:dbus:1.12.28:*:*:*:*:*:*:*
   - cpe:2.3:a:freedesktop:dbus:1.12.4:*:*:*:*:*:*:*
   - cpe:2.3:a:freedesktop:dbus:1.12.6:*:*:*:*:*:*:*
   - cpe:2.3:a:freedesktop:dbus:1.12.8:*:*:*:*:*:*:*
@@ -114,12 +115,17 @@ cpes:
   - cpe:2.3:a:freedesktop:dbus:1.13.8:*:*:*:*:*:*:*
   - cpe:2.3:a:freedesktop:dbus:1.1.4:*:*:*:*:*:*:*
   - cpe:2.3:a:freedesktop:dbus:1.14.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:freedesktop:dbus:1.14.10:*:*:*:*:*:*:*
+  - cpe:2.3:a:freedesktop:dbus:1.14.12:*:*:*:*:*:*:*
   - cpe:2.3:a:freedesktop:dbus:1.14.2:*:*:*:*:*:*:*
   - cpe:2.3:a:freedesktop:dbus:1.14.4:*:*:*:*:*:*:*
   - cpe:2.3:a:freedesktop:dbus:1.14.6:*:*:*:*:*:*:*
+  - cpe:2.3:a:freedesktop:dbus:1.14.8:*:*:*:*:*:*:*
   - cpe:2.3:a:freedesktop:dbus:1.15.0:*:*:*:*:*:*:*
   - cpe:2.3:a:freedesktop:dbus:1.15.2:*:*:*:*:*:*:*
   - cpe:2.3:a:freedesktop:dbus:1.15.4:*:*:*:*:*:*:*
+  - cpe:2.3:a:freedesktop:dbus:1.15.6:*:*:*:*:*:*:*
+  - cpe:2.3:a:freedesktop:dbus:1.15.8:*:*:*:*:*:*:*
   - cpe:2.3:a:freedesktop:dbus:1.2.1:*:*:*:*:*:*:*
   - cpe:2.3:a:freedesktop:dbus:1.2.10:*:*:*:*:*:*:*
   - cpe:2.3:a:freedesktop:dbus:1.2.12:*:*:*:*:*:*:*

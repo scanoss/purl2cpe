@@ -69,3 +69,6 @@ cpes:
   - cpe:2.3:a:nodejs:nodejs:0.8.7:*:*:*:*:*:*:*
   - cpe:2.3:a:nodejs:nodejs:0.8.8:*:*:*:*:*:*:*
   - cpe:2.3:a:nodejs:nodejs:0.8.9:*:*:*:*:*:*:*
+  - cpe:2.3:a:nodejs:nodejs:22.x:*:*:*:*:*:*:*
+  - cpe:2.3:a:nodejs:nodejs:24.x:*:*:*:*:*:*:*
+  - cpe:2.3:a:nodejs:nodejs:26.x:*:*:*:*:*:*:*

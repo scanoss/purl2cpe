@@ -92,3 +92,5 @@ cpes:
   - cpe:2.3:a:rapid7:velociraptor:0.77.1:rc1:*:*:*:*:*:*
   - cpe:2.3:a:rapid7:velociraptor:0.77.2:*:*:*:*:*:*:*
   - cpe:2.3:a:rapid7:velociraptor:0.77.3:*:*:*:*:*:*:*
+  - cpe:2.3:a:rapid7:velociraptor:0.77.4:*:*:*:*:*:*:*
+  - cpe:2.3:a:rapid7:velociraptor:0.77.5:*:*:*:*:*:*:*
